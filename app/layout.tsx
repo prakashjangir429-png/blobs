@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import { Noto_Sans, Outfit } from 'next/font/google'
 import './globals.css'
 import RainbowCursor from '@/components/Rainbow'
-import { Navigation } from '@/components/Navigation'
-import { Footer } from '@/components/Footer'
+import SiteShell from '@/components/SiteShell'
+
 import KKKmain from '@/lib/humanize'
 
 const notoSans = Noto_Sans({
@@ -42,10 +42,7 @@ export default function RootLayout({
     <html lang="en" className={outfit.variable}>
       <body className="relative antialiased font-sans">
         <div className='relative z-0 !font-medium'>
-          <Navigation />
-
-          {children}
-          <Footer />
+          <SiteShell>{children}</SiteShell>
 
         </div>
         {/* <RainbowCursor/> */}

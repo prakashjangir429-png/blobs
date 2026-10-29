@@ -1,6 +1,7 @@
 // app/blog/BlogClient.tsx
 "use client";
 
+import { submitLead } from "@/lib/submit-lead";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
@@ -177,8 +178,8 @@ export default function BlogClient({ initialBlogs, initialCategories }: BlogClie
 
     setLoading(true);
     try {
-      // Simulate API call - replace with actual newsletter API
-      await new Promise(resolve => setTimeout(resolve, 1000));
+      // Confirm persistence before showing the subscription success state.
+      await submitLead({ email, kind: "newsletter" });
       setSubscribed(true);
       // toast.success('Successfully subscribed to newsletter!');
       setTimeout(() => {
@@ -186,7 +187,7 @@ export default function BlogClient({ initialBlogs, initialCategories }: BlogClie
         setEmail("");
       }, 3000);
     } catch (error) {
-      // toast.error('Failed to subscribe. Please try again.');
+      window.alert(error instanceof Error ? error.message : "Unable to subscribe. Please try again.");
     } finally {
       setLoading(false);
     }

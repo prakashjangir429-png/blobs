@@ -1,6 +1,7 @@
 // components/contact/ContactClient.tsx
 "use client";
 
+import { submitLead } from "@/lib/submit-lead";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
@@ -77,6 +78,7 @@ export default function ContactClient({ initialData }: ContactClientProps) {
   
   const [activeOffice, setActiveOffice] = useState(offices[0]);
   const [formState, setFormState] = useState<"idle" | "submitting" | "success">("idle");
+  const [submitError, setSubmitError] = useState("");
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -89,9 +91,14 @@ export default function ContactClient({ initialData }: ContactClientProps) {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setFormState("submitting");
-
-    // Simulate API call
-    await new Promise((resolve) => setTimeout(resolve, 1500));
+    setSubmitError("");
+    try {
+      await submitLead({ ...formData, kind: "enquiry" });
+    } catch (error) {
+      setSubmitError(error instanceof Error ? error.message : "Unable to send. Please try again.");
+      setFormState("idle");
+      return;
+    }
 
     setFormState("success");
     setFormData({
@@ -117,6 +124,7 @@ export default function ContactClient({ initialData }: ContactClientProps) {
       <HeroSection companyInfo={companyInfo} />
       
       <MainContent
+        submitError={submitError}
         activeOffice={activeOffice}
         setActiveOffice={setActiveOffice}
         formState={formState}
@@ -239,6 +247,7 @@ function HeroSection({ companyInfo }: { companyInfo: ContactClientProps["initial
 
 // Main Content
 function MainContent({
+  submitError,
   activeOffice,
   setActiveOffice,
   formState,
@@ -250,6 +259,7 @@ function MainContent({
   budgetRanges,
   socialLinks,
 }: {
+  submitError: string;
   activeOffice: Office;
   setActiveOffice: (office: Office) => void;
   formState: "idle" | "submitting" | "success";
@@ -311,6 +321,7 @@ function MainContent({
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
+                  {submitError && <p role="alert" className="text-sm text-red-700">{submitError}</p>}
                   <div className="grid md:grid-cols-2 gap-6">
                     <div className="space-y-2">
                       <label className="text-sm font-semibold text-[#0f2a6b]">Full Name *</label>

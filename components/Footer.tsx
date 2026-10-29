@@ -1,5 +1,6 @@
 'use client'
 
+import { submitLead } from '@/lib/submit-lead'
 import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
 import Image from 'next/image'
@@ -24,9 +25,11 @@ export function Footer() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  const handleSubscribe = (e: React.FormEvent) => {
+  const handleSubscribe = async (e: React.FormEvent) => {
     e.preventDefault()
     if (email) {
+      try { await submitLead({ email, kind: "newsletter" }) }
+      catch (error) { window.alert(error instanceof Error ? error.message : "Unable to subscribe."); return }
       setSubscribed(true)
       setEmail('')
       setTimeout(() => setSubscribed(false), 3000)

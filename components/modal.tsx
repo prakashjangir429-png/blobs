@@ -1,8 +1,10 @@
+import { submitLead } from "@/lib/submit-lead";
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
 
 export const EnquiryModal = ({ isOpen, onClose, title = "Get in Touch!", buttonText = "Send Enquiry" }) => {
+  const [submitError, setSubmitError] = useState("");
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -28,9 +30,14 @@ export const EnquiryModal = ({ isOpen, onClose, title = "Get in Touch!", buttonT
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
-    // Simulate API call
-    await new Promise(resolve => setTimeout(resolve, 2000));
+    setSubmitError("");
+    try {
+      await submitLead({ ...formData, kind: "enquiry" });
+    } catch (error) {
+      setSubmitError(error instanceof Error ? error.message : "Unable to send. Please try again.");
+      setIsSubmitting(false);
+      return;
+    }
     
     setIsSubmitting(false);
     setIsSuccess(true);
@@ -183,6 +190,7 @@ export const EnquiryModal = ({ isOpen, onClose, title = "Get in Touch!", buttonT
                       </div>
 
                       <form onSubmit={handleSubmit}>
+      {submitError && <p role="alert" className="mb-4 text-sm text-red-700">{submitError}</p>}
                         <AnimatePresence mode="wait">
                           {currentStep === 1 && (
                             <div

@@ -1,5 +1,6 @@
 "use client";
 
+import LeadForm from "@/components/LeadForm";
 import { motion, useInView } from "framer-motion";
 import { useRef, useEffect, useState } from "react";
 import { ArrowUpRight, CheckCircle2, Award, Users, Briefcase, Clock, ArrowRight } from "lucide-react";
@@ -765,96 +766,7 @@ export function ServicesSection() {
                 </p>
               </div>
 
-              <form
-                onSubmit={(e) => {
-                  e.preventDefault();
-                }}
-                className="space-y-4"
-              >
-                {/* Name */}
-                <div>
-                  <label className="block text-xs text-slate-700 font-medium mb-1">
-                    Full Name <span className="text-red-500">*</span>
-                  </label>
-                  <input
-                    type="text"
-                    placeholder="Enter your full name"
-                    className="w-full h-11 px-5 border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-red-500/20 focus:border-red-500 transition"
-                  />
-                </div>
-
-                {/* Email */}
-                <div>
-                  <label className="block text-xs text-slate-700 font-medium mb-1">
-                    Email Address <span className="text-red-500">*</span>
-                  </label>
-                  <input
-                    type="email"
-                    placeholder="Enter your email address"
-                    className="w-full h-11 px-5 border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-red-500/20 focus:border-red-500 transition"
-                  />
-                </div>
-
-                {/* Phone */}
-
-
-                {/* Row */}
-                <div className="grid md:grid-cols-2 gap-2">
-                  <div>
-                    <label className="block text-xs text-slate-700 font-medium mb-1">
-                      Phone Number <span className="text-red-500">*</span>
-                    </label>
-                    <input
-                      type="tel"
-                      placeholder="Enter your mobile number"
-                      className="w-full h-11 px-5 border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-red-500/20 focus:border-red-500 transition"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-xs text-slate-700 font-medium mb-1">
-                      Service Required <span className="text-red-500">*</span>
-                    </label>
-
-                    <select
-                      className="w-full h-11 px-5 border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-red-500/20 focus:border-red-500"
-                    >
-                      <option>Select Service</option>
-                      <option>Web Development</option>
-                      <option>Mobile App Development</option>
-                      <option>UI/UX Design</option>
-                      <option>SEO & Marketing</option>
-                      <option>Custom Software</option>
-                    </select>
-                  </div>
-
-                </div>
-
-                {/* Message */}
-                <div>
-                  <label className="block text-xs text-slate-700 font-medium mb-2">
-                    Project Details
-                  </label>
-                  <textarea
-                    rows={2}
-                    placeholder="Tell us about your project requirements..."
-                    className="w-full px-5 py-2 text-sm border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-red-500/20 focus:border-red-500 resize-none"
-                  />
-                </div>
-
-                {/* Button */}
-                <div className="">
-                  <button
-                    type="submit"
-                    className=" flex items-center rounded-lg justify-center px-10 h-10 bg-[#0f2a6b] hover:from-red-600 hover:to-red-700 text-white text-base shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5"
-                  >
-                    Submit
-                  </button>
-
-                  <p className="text-center text-xs font-medium text-slate-500 mt-3">
-                    Our team will contact you within 24 hours
-                  </p>
-                </div>
-              </form>
+              <LeadForm />
             </div>
           </div>
         </div>

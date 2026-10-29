@@ -1,5 +1,6 @@
 "use client";
 
+import { submitLead } from "@/lib/submit-lead";
 import { useState } from "react";
 import { CheckCircle2, ChevronRight } from "lucide-react";
 
@@ -8,6 +9,7 @@ interface HireEnquiryFormProps {
 }
 
 export default function HireEnquiryForm({ dev }: HireEnquiryFormProps) {
+  const [submitError, setSubmitError] = useState("");
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -32,9 +34,14 @@ export default function HireEnquiryForm({ dev }: HireEnquiryFormProps) {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1500));
+    setSubmitError("");
+    try {
+      await submitLead({ ...formData, kind: "enquiry" });
+    } catch (error) {
+      setSubmitError(error instanceof Error ? error.message : "Unable to send. Please try again.");
+      setIsSubmitting(false);
+      return;
+    }
 
     setIsSubmitting(false);
     setSubmitted(true);
@@ -70,6 +77,7 @@ export default function HireEnquiryForm({ dev }: HireEnquiryFormProps) {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
+      {submitError && <p role="alert" className="mb-4 text-sm text-red-700">{submitError}</p>}
       <div className="grid sm:grid-cols-2 gap-4">
         <div>
           <label htmlFor="name" className="block text-sm font-semibold text-[#0f2a6b] mb-1">
