@@ -6,10 +6,8 @@ __v0_jsx-dev-runtime.ts
 # Common ignores
 node_modules/
 .next/
-.env*.local
 .DS_Store
-# Local credentials and verification output
-.env
+
 *.local.txt
 *-types.log
 *.tsbuildinfo
