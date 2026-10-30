@@ -1,6 +1,7 @@
 // components/hire/HireClient.tsx
 "use client";
 
+import HireEnquirySection from "@/components/HireEnquirySection";
 import { motion, useInView, AnimatePresence } from "framer-motion";
 import { useRef, useState } from "react";
 import Image from "next/image";
@@ -118,6 +119,7 @@ export default function HireClient({ initialData }: HireClientProps) {
   return (
     <div className="min-h-screen bg-white overflow-x-hidden">
       <HeroSection stats={stats} />
+      <HireEnquirySection />
       <WhyHireSection whyHireUs={whyHireUs} />
       <BenefitsSection hireBenefits={hireBenefits} />
       <EngagementModelsSection engagementModels={engagementModels} />

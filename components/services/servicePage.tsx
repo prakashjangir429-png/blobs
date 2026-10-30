@@ -4,7 +4,8 @@ import { motion, AnimatePresence, useScroll, useTransform, useInView } from "fra
 import { useRef, useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import {services} from "@/data/services.json";
+import {services as originalServices} from "@/data/services.json";
+import { usePageContent } from "@/hooks/use-page-content";
 import {
   ArrowUpRight,
   CheckCircle2,
@@ -429,7 +430,8 @@ const clientLogos = [
 /* ─────────────────────────────────────────────
    MAIN SERVICES PAGE
 ───────────────────────────────────────────── */
-export default function ServicesPage() {
+export default function ServicesPage({ initialServices = originalServices }: { initialServices?: typeof originalServices }) {
+  const { services } = usePageContent("services", { services: initialServices });
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [isFilterOpen, setIsFilterOpen] = useState(false);
 
@@ -467,6 +469,7 @@ export default function ServicesPage() {
 
       {/* ── SERVICES GRID ── */}
       <ServicesGridSection
+        services={services}
         activeCategory={activeCategory}
         filteredCategories={filteredCategories}
       />
@@ -657,9 +660,11 @@ function HeroSection({
    SERVICES GRID SECTION
 ───────────────────────────────────────────── */
 function ServicesGridSection({
+  services,
   activeCategory,
   filteredCategories,
 }: {
+  services: typeof originalServices;
   activeCategory: string;
   filteredCategories: any[];
 }) {
@@ -714,8 +719,7 @@ function ServicesGridSection({
 
         {/* Services Grid */}
         <AnimatePresence mode="wait">
-          <div
-            key={selectedCategory}
+          <motion.div key={selectedCategory}
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
@@ -723,8 +727,7 @@ function ServicesGridSection({
             className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
           >
             {services.map((service: any, idx: number) => (
-                <div
-                  key={service.slug}
+                <motion.div key={service.slug}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.08 }}
@@ -738,7 +741,7 @@ function ServicesGridSection({
                     {/* Image */}
                     <div className="relative h-48 overflow-hidden">
                       <Image
-                        src={"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8ha0zBLnZARKomQQ5odVOiq7Cza2hnPHREMN0OOWHwnL2Qphmol7Gr4g&s=10"}
+                        src={service.coverImage || service.hero?.heroImage || service.image || "/images/it-services.jpg"}
                         alt={service.name || service.metaTitle}
                         fill
                         onError={() => (
@@ -782,9 +785,9 @@ function ServicesGridSection({
                       </div>
                     </div>
                   </Link>
-                </div>
+                </motion.div>
             ))}
-          </div>
+          </motion.div>
         </AnimatePresence>
       </div>
     </section>

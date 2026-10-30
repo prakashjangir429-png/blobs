@@ -238,15 +238,7 @@ const schema = {
 };
 
 export default async function HomePage() {
-  const [blogsResponse] = await Promise.all([
-    getAllBlogs({
-      sortBy: 'createdAt',
-      sortOrder: 'desc',
-      limit: 3,
-    })
-  ]);
-
-   const blogPosts = blogsResponse.data;
+  const blogPosts: never[] = [];
 
   return (
     <>

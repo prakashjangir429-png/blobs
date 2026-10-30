@@ -1,10 +1,12 @@
 import ServiceDetailPage from "@/components/services/DetailPage";
 import type { Metadata } from "next";
-import servicesData from "@/data/services.json";
+import { pageContent } from "@/lib/server/content";
+export const dynamic = "force-dynamic";
 import Link from "next/link";
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const { slug } = await params;
+    const servicesData = await pageContent("services");
   const service = servicesData.services.find((s) => s.slug == slug);
 
   const seo = servicesData?.seo.find((s) => s.slug == slug);
@@ -68,6 +70,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 
 export default async function ServiceDetail({ params }: { params: { slug: string } }) {
   const { slug } = await params;
+    const servicesData = await pageContent("services");
   const service = servicesData.services.find((s) => s.slug === slug);
 
   if (!service) {

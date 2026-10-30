@@ -1,3 +1,5 @@
+import { pageContent } from "@/lib/server/content";
+export const dynamic = "force-dynamic";
 // app/services/page.tsx
 import ServicesPage from "@/components/services/servicePage";
 import { Metadata } from "next";
@@ -43,7 +45,8 @@ export const metadata: Metadata = {
 };
 
 
-export default function Services() {
+export default async function Services() {
+  const content = await pageContent("services");
 
   // Structured data
   const schema = {
@@ -71,7 +74,7 @@ export default function Services() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       /> */}
-      <ServicesPage/>
+      <ServicesPage initialServices={content.services}/>
     </>
   );
 }

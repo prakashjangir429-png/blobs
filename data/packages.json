@@ -1,0 +1,1597 @@
+{
+  "listing": {
+    "eyebrow": "Your next step, clearly scoped",
+    "title": "Big plans start with",
+    "highlight": "the right package.",
+    "description": "Explore practical starting points for search visibility, website development, or both. Choose a package, review the scope, and talk to us about your requirements.",
+    "seoTitle": "SEO & Website Development Packages | Digitonix",
+    "seoDescription": "Explore SEO, website development, and combined starter packages. Review prices, scope, deliverables, and options, then enquire for a confirmed proposal.",
+    "comparisonTitle": "Find the starting point that fits",
+    "comparisonDescription": "Compare the core focus of each package. Open the detail page for the complete starter scope.",
+    "faqTitle": "Before you choose a package",
+    "faqs": [
+      {
+        "question": "Can you customise a package?",
+        "answer": "Yes. Every project starts with a requirements review. We confirm the final scope, billing, and timeline in your proposal."
+      },
+      {
+        "question": "Are these starting prices?",
+        "answer": "Yes. These prices describe starter scopes. Additional requirements and third-party costs are discussed before work begins."
+      }
+    ],
+    "ctaTitle": "Not sure which package fits?",
+    "ctaDescription": "Tell us what you want to achieve. We’ll help you choose a practical next step.",
+    "ctaLabel": "Talk to our team"
+  },
+  "packages": [
+    {
+      "slug": "seo-package",
+      "title": "SEO Starter Package",
+      "shortTitle": "SEO",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": false,
+      "category": "seo",
+      "price": 4999,
+      "currency": "INR",
+      "priceLabel": "Starting at",
+      "billingLabel": "",
+      "billingNote": "Final scope, timeline, and billing are confirmed after reviewing your requirements.",
+      "hero": {
+        "eyebrow": "For existing websites",
+        "title": "Build a stronger foundation for search.",
+        "description": "A focused SEO starting point for a business that already has a website. Understand search opportunities, improve important pages, and leave with a clear set of priorities.",
+        "image": "",
+        "imageAlt": "SEO Starter Package",
+        "primaryLabel": "Discuss this package",
+        "secondaryLabel": "Explore what’s included"
+      },
+      "summary": "Businesses with an existing website that needs a clearer SEO foundation.",
+      "menuDescription": "A focused SEO starting point for a business that already has a website. Understand search opportunities, improve important pages, and leave with a clear set of priorities.",
+      "menuInclusions": [
+        "Review of one existing website",
+        "Keyword mapping for up to 5 agreed pages",
+        "On-page improvements for up to 5 pages",
+        "Technical SEO baseline review",
+        "Search Console and analytics setup review",
+        "A prioritised action summary"
+      ],
+      "overview": {
+        "enabled": true,
+        "eyebrow": "Start with a clear plan",
+        "title": "What the seo package is designed to do",
+        "description": "A focused SEO starting point for a business that already has a website. Understand search opportunities, improve important pages, and leave with a clear set of priorities.",
+        "points": [
+          "Review of one existing website",
+          "Keyword mapping for up to 5 agreed pages",
+          "On-page improvements for up to 5 pages",
+          "Technical SEO baseline review",
+          "Search Console and analytics setup review",
+          "A prioritised action summary"
+        ]
+      },
+      "deliverables": {
+        "enabled": true,
+        "eyebrow": "The scope, explained",
+        "title": "Everything in your starting package",
+        "description": "The items below describe the starter scope. We confirm your actual requirements and deliverables before work begins.",
+        "items": [
+          {
+            "title": "Website & search baseline",
+            "description": "Review the current structure, indexing signals, and important user journeys.",
+            "points": [
+              "One website reviewed",
+              "Existing search setup checked",
+              "Priority issues documented"
+            ]
+          },
+          {
+            "title": "Keyword & page mapping",
+            "description": "Connect relevant search topics to the pages your customers need.",
+            "points": [
+              "Up to 10 keyword themes researched",
+              "Mapping for up to 5 agreed pages",
+              "Search intent and content gaps noted"
+            ]
+          },
+          {
+            "title": "On-page optimisation",
+            "description": "Improve the agreed page-level elements that explain your content to users and search engines.",
+            "points": [
+              "Title and meta description recommendations",
+              "Heading and internal-link improvements",
+              "Image alt-text recommendations"
+            ]
+          },
+          {
+            "title": "Technical SEO essentials",
+            "description": "Check the basic signals that help search engines discover and interpret the website.",
+            "points": [
+              "Sitemap and robots review",
+              "Indexing and canonical checks",
+              "Mobile and performance recommendations"
+            ]
+          },
+          {
+            "title": "Measurement & next steps",
+            "description": "Define what to review and where to focus after the initial work.",
+            "points": [
+              "Existing analytics and Search Console reviewed",
+              "Baseline observations summarised",
+              "Prioritised recommendations handed over"
+            ]
+          }
+        ]
+      },
+      "benefits": {
+        "enabled": true,
+        "eyebrow": "A purposeful starting point",
+        "title": "A practical way to move your business forward",
+        "items": [
+          {
+            "title": "A defined starting scope",
+            "description": "Understand the work included before the project starts."
+          },
+          {
+            "title": "A consistent experience",
+            "description": "Keep content, structure, and user journeys aligned with your business."
+          },
+          {
+            "title": "A collaborative process",
+            "description": "Share feedback at agreed review points and stay informed."
+          },
+          {
+            "title": "Room for the next step",
+            "description": "Plan additional work around your priorities after the starter scope."
+          }
+        ]
+      },
+      "audience": {
+        "enabled": true,
+        "title": "Is this package right for you?",
+        "description": "Businesses with an existing website that needs a clearer SEO foundation.",
+        "items": [
+          "You have a focused business goal and a clear point of contact.",
+          "You want an agreed starter scope before expanding the work.",
+          "You can provide the content and access needed for delivery."
+        ]
+      },
+      "process": {
+        "enabled": true,
+        "eyebrow": "From enquiry to delivery",
+        "title": "How your package gets started",
+        "steps": [
+          {
+            "title": "Share your requirements",
+            "description": "Tell us what you need, your starting point, and any important constraints."
+          },
+          {
+            "title": "Confirm scope & billing",
+            "description": "Review the deliverables, exclusions, timeline, and commercial terms together."
+          },
+          {
+            "title": "Create & review",
+            "description": "We work through the agreed scope and collect feedback at planned checkpoints."
+          },
+          {
+            "title": "Deliver & plan ahead",
+            "description": "Receive the agreed handover and discuss any future work separately."
+          }
+        ]
+      },
+      "requirements": {
+        "enabled": true,
+        "title": "What we’ll need from you",
+        "description": "Having these ready helps us scope the work accurately and avoid unnecessary delays.",
+        "items": [
+          "Access to the existing website or CMS",
+          "Search Console and analytics access, where available",
+          "Target services, audience, and locations",
+          "One point of contact for review and approval"
+        ]
+      },
+      "exclusions": {
+        "enabled": true,
+        "title": "What is outside this starting price?",
+        "description": "These items can change the scope or require separate services. We discuss them before committing to the work.",
+        "items": [
+          "Website redesign or new website pages",
+          "Paid advertising spend and paid SEO tools",
+          "Ongoing content writing or link-building campaigns",
+          "Additional sites or pages beyond the agreed scope"
+        ]
+      },
+      "addons": {
+        "enabled": true,
+        "title": "Need a little more?",
+        "description": "Tell us about any additional requirements. Optional work is scoped and quoted separately.",
+        "items": [
+          "Additional page optimisation",
+          "Content briefs and writing",
+          "Local landing pages",
+          "Ongoing SEO support"
+        ]
+      },
+      "timeline": {
+        "enabled": true,
+        "title": "A timeline built around your brief",
+        "description": "We confirm the delivery schedule after reviewing your content, access, requirements, and feedback availability. The starting price does not imply a fixed delivery date.",
+        "steps": [
+          "Requirements and access reviewed",
+          "Scope and schedule agreed",
+          "Delivery checkpoints planned",
+          "Handover and next priorities confirmed"
+        ]
+      },
+      "faq": {
+        "enabled": true,
+        "title": "A few questions before you begin",
+        "items": [
+          {
+            "question": "Is the displayed amount the final price?",
+            "answer": "The starting amount of {{price}} is the entry price for an agreed starter scope. We confirm the final deliverables, price, billing, and any additional costs after reviewing your brief."
+          },
+          {
+            "question": "How is this package billed?",
+            "answer": "Billing terms are confirmed in your proposal before work begins. Use the enquiry form to discuss the arrangement that fits your project."
+          },
+          {
+            "question": "Can I change what is included?",
+            "answer": "Yes. Share your requirements and we can propose an adjusted scope. Extra pages, integrations, campaigns, or ongoing support may change the price."
+          },
+          {
+            "question": "How soon can the work be completed?",
+            "answer": "The schedule depends on the agreed scope, content readiness, access, and review turnaround. We confirm a practical timeline after discovery."
+          },
+          {
+            "question": "What happens after the starter scope is delivered?",
+            "answer": "We complete the agreed handover and explain the next priorities. Ongoing maintenance, SEO, content, or additional development can be discussed as a separate engagement."
+          },
+          {
+            "question": "How do I get started?",
+            "answer": "Send your name, contact details, and requirements through the package enquiry form. Our team will follow up to review the scope and next steps."
+          }
+        ]
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Let’s plan your package",
+        "description": "Share your requirements and we’ll confirm the scope, timeline, and price.",
+        "service": "SEO Starter Package"
+      },
+      "closingCta": {
+        "enabled": true,
+        "title": "A clear next step starts with a conversation.",
+        "description": "Bring your requirements. We’ll help you shape the right starting scope.",
+        "label": "Enquire about this package"
+      },
+      "related": {
+        "enabled": true,
+        "title": "Explore your other starting points",
+        "slugs": [
+          "website-development-package",
+          "seo-website-package"
+        ]
+      },
+      "seo": {
+        "title": "{{title}} from {{price}} | Digitonix",
+        "description": "Explore {{title}} starting at {{price}}. Review the starter scope, deliverables, process, and options, then enquire for a confirmed proposal.",
+        "keywords": [
+          "SEO Starter Package",
+          "Digitonix packages",
+          "SEO services"
+        ]
+      },
+      "priceOnRequest": false
+    },
+    {
+      "slug": "website-development-package",
+      "title": "Website Development Package",
+      "shortTitle": "Website Development",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": false,
+      "category": "web",
+      "price": 5999,
+      "currency": "INR",
+      "priceLabel": "Starting at",
+      "billingLabel": "",
+      "billingNote": "Final scope, timeline, and billing are confirmed after reviewing your requirements.",
+      "hero": {
+        "eyebrow": "For a new digital presence",
+        "title": "A clear, professional home for your business.",
+        "description": "Launch a focused business website with responsive layouts, essential pages, and a direct path to enquiry. Start with a practical scope that fits your first digital milestone.",
+        "image": "",
+        "imageAlt": "Website Development Package",
+        "primaryLabel": "Discuss this package",
+        "secondaryLabel": "Explore what’s included"
+      },
+      "summary": "Businesses launching their first website or replacing a simple existing site.",
+      "menuDescription": "Launch a focused business website with responsive layouts, essential pages, and a direct path to enquiry. Start with a practical scope that fits your first digital milestone.",
+      "menuInclusions": [
+        "Up to 5 agreed content pages",
+        "Responsive desktop and mobile layouts",
+        "One standard enquiry form",
+        "Basic page titles and descriptions",
+        "Content integration from supplied material",
+        "Launch review and handover"
+      ],
+      "overview": {
+        "enabled": true,
+        "eyebrow": "Start with a clear plan",
+        "title": "What the website development package is designed to do",
+        "description": "Launch a focused business website with responsive layouts, essential pages, and a direct path to enquiry. Start with a practical scope that fits your first digital milestone.",
+        "points": [
+          "Up to 5 agreed content pages",
+          "Responsive desktop and mobile layouts",
+          "One standard enquiry form",
+          "Basic page titles and descriptions",
+          "Content integration from supplied material",
+          "Launch review and handover"
+        ]
+      },
+      "deliverables": {
+        "enabled": true,
+        "eyebrow": "The scope, explained",
+        "title": "Everything in your starting package",
+        "description": "The items below describe the starter scope. We confirm your actual requirements and deliverables before work begins.",
+        "items": [
+          {
+            "title": "Discovery & page planning",
+            "description": "Agree the audience, content structure, and priorities for your starter website.",
+            "points": [
+              "Up to 5 content pages planned",
+              "A navigation and content structure agreed",
+              "One visual direction selected"
+            ]
+          },
+          {
+            "title": "Responsive website build",
+            "description": "Create a consistent experience across the core pages in your agreed scope.",
+            "points": [
+              "Responsive page layouts",
+              "Reusable design elements",
+              "Supplied brand assets and content integrated"
+            ]
+          },
+          {
+            "title": "Enquiry & contact journeys",
+            "description": "Give visitors a straightforward way to understand your offering and get in touch.",
+            "points": [
+              "One standard enquiry form",
+              "Call and WhatsApp links where required",
+              "Contact details and relevant service information"
+            ]
+          },
+          {
+            "title": "Essential launch setup",
+            "description": "Review the core website behaviour and the basic page information needed for launch.",
+            "points": [
+              "Basic titles and meta descriptions",
+              "Mobile and browser checks",
+              "Form submission verification"
+            ]
+          },
+          {
+            "title": "Handover & next steps",
+            "description": "Prepare your team to use the completed website and plan future improvements.",
+            "points": [
+              "One consolidated feedback round",
+              "Agreed content-update walkthrough",
+              "Launch and access handover"
+            ]
+          }
+        ]
+      },
+      "benefits": {
+        "enabled": true,
+        "eyebrow": "A purposeful starting point",
+        "title": "A practical way to move your business forward",
+        "items": [
+          {
+            "title": "A defined starting scope",
+            "description": "Understand the work included before the project starts."
+          },
+          {
+            "title": "A consistent experience",
+            "description": "Keep content, structure, and user journeys aligned with your business."
+          },
+          {
+            "title": "A collaborative process",
+            "description": "Share feedback at agreed review points and stay informed."
+          },
+          {
+            "title": "Room for the next step",
+            "description": "Plan additional work around your priorities after the starter scope."
+          }
+        ]
+      },
+      "audience": {
+        "enabled": true,
+        "title": "Is this package right for you?",
+        "description": "Businesses launching their first website or replacing a simple existing site.",
+        "items": [
+          "You have a focused business goal and a clear point of contact.",
+          "You want an agreed starter scope before expanding the work.",
+          "You can provide the content and access needed for delivery."
+        ]
+      },
+      "process": {
+        "enabled": true,
+        "eyebrow": "From enquiry to delivery",
+        "title": "How your package gets started",
+        "steps": [
+          {
+            "title": "Share your requirements",
+            "description": "Tell us what you need, your starting point, and any important constraints."
+          },
+          {
+            "title": "Confirm scope & billing",
+            "description": "Review the deliverables, exclusions, timeline, and commercial terms together."
+          },
+          {
+            "title": "Create & review",
+            "description": "We work through the agreed scope and collect feedback at planned checkpoints."
+          },
+          {
+            "title": "Deliver & plan ahead",
+            "description": "Receive the agreed handover and discuss any future work separately."
+          }
+        ]
+      },
+      "requirements": {
+        "enabled": true,
+        "title": "What we’ll need from you",
+        "description": "Having these ready helps us scope the work accurately and avoid unnecessary delays.",
+        "items": [
+          "Logo, brand preferences, and contact details",
+          "Final text and images for the agreed pages",
+          "Domain and hosting access, if already available",
+          "A point of contact to review the website"
+        ]
+      },
+      "exclusions": {
+        "enabled": true,
+        "title": "What is outside this starting price?",
+        "description": "These items can change the scope or require separate services. We discuss them before committing to the work.",
+        "items": [
+          "Domain registration and hosting charges",
+          "Ecommerce, payment gateways, or custom web applications",
+          "Professional copywriting, photography, or paid assets",
+          "Extra pages and ongoing maintenance beyond the agreed scope"
+        ]
+      },
+      "addons": {
+        "enabled": true,
+        "title": "Need a little more?",
+        "description": "Tell us about any additional requirements. Optional work is scoped and quoted separately.",
+        "items": [
+          "Additional content pages",
+          "Ecommerce and payments",
+          "Content writing and brand assets",
+          "Maintenance and support"
+        ]
+      },
+      "timeline": {
+        "enabled": true,
+        "title": "A timeline built around your brief",
+        "description": "We confirm the delivery schedule after reviewing your content, access, requirements, and feedback availability. The starting price does not imply a fixed delivery date.",
+        "steps": [
+          "Requirements and access reviewed",
+          "Scope and schedule agreed",
+          "Delivery checkpoints planned",
+          "Handover and next priorities confirmed"
+        ]
+      },
+      "faq": {
+        "enabled": true,
+        "title": "A few questions before you begin",
+        "items": [
+          {
+            "question": "Is the displayed amount the final price?",
+            "answer": "The starting amount of {{price}} is the entry price for an agreed starter scope. We confirm the final deliverables, price, billing, and any additional costs after reviewing your brief."
+          },
+          {
+            "question": "How is this package billed?",
+            "answer": "Billing terms are confirmed in your proposal before work begins. Use the enquiry form to discuss the arrangement that fits your project."
+          },
+          {
+            "question": "Can I change what is included?",
+            "answer": "Yes. Share your requirements and we can propose an adjusted scope. Extra pages, integrations, campaigns, or ongoing support may change the price."
+          },
+          {
+            "question": "How soon can the work be completed?",
+            "answer": "The schedule depends on the agreed scope, content readiness, access, and review turnaround. We confirm a practical timeline after discovery."
+          },
+          {
+            "question": "What happens after the starter scope is delivered?",
+            "answer": "We complete the agreed handover and explain the next priorities. Ongoing maintenance, SEO, content, or additional development can be discussed as a separate engagement."
+          },
+          {
+            "question": "How do I get started?",
+            "answer": "Send your name, contact details, and requirements through the package enquiry form. Our team will follow up to review the scope and next steps."
+          }
+        ]
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Let’s plan your package",
+        "description": "Share your requirements and we’ll confirm the scope, timeline, and price.",
+        "service": "Website Development Package"
+      },
+      "closingCta": {
+        "enabled": true,
+        "title": "A clear next step starts with a conversation.",
+        "description": "Bring your requirements. We’ll help you shape the right starting scope.",
+        "label": "Enquire about this package"
+      },
+      "related": {
+        "enabled": true,
+        "title": "Explore your other starting points",
+        "slugs": [
+          "seo-package",
+          "seo-website-package"
+        ]
+      },
+      "seo": {
+        "title": "{{title}} from {{price}} | Digitonix",
+        "description": "Explore {{title}} starting at {{price}}. Review the starter scope, deliverables, process, and options, then enquire for a confirmed proposal.",
+        "keywords": [
+          "Website Development Package",
+          "Digitonix packages",
+          "website development"
+        ]
+      },
+      "priceOnRequest": false
+    },
+    {
+      "slug": "seo-website-package",
+      "title": "SEO + Website Package",
+      "shortTitle": "SEO + Website",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": true,
+      "category": "combo",
+      "price": 8999,
+      "currency": "INR",
+      "priceLabel": "Starting at",
+      "billingLabel": "",
+      "billingNote": "Final scope, timeline, and billing are confirmed after reviewing your requirements.",
+      "hero": {
+        "eyebrow": "A coordinated starting point",
+        "title": "Build your website with search in mind.",
+        "description": "Bring a starter business website and an SEO foundation into one coordinated scope. Plan the pages, develop the experience, and organise the essentials for discovery and measurement.",
+        "image": "",
+        "imageAlt": "SEO + Website Package",
+        "primaryLabel": "Discuss this package",
+        "secondaryLabel": "Explore what’s included"
+      },
+      "summary": "Businesses that want a new starter website and a focused SEO setup in one engagement.",
+      "menuDescription": "Bring a starter business website and an SEO foundation into one coordinated scope. Plan the pages, develop the experience, and organise the essentials for discovery and measurement.",
+      "menuInclusions": [
+        "Up to 5 agreed website pages",
+        "Responsive design and development",
+        "One standard enquiry form",
+        "Keyword mapping for the agreed pages",
+        "On-page SEO and technical baseline",
+        "Launch, measurement review, and handover"
+      ],
+      "overview": {
+        "enabled": true,
+        "eyebrow": "Start with a clear plan",
+        "title": "What the seo + website package is designed to do",
+        "description": "Bring a starter business website and an SEO foundation into one coordinated scope. Plan the pages, develop the experience, and organise the essentials for discovery and measurement.",
+        "points": [
+          "Up to 5 agreed website pages",
+          "Responsive design and development",
+          "One standard enquiry form",
+          "Keyword mapping for the agreed pages",
+          "On-page SEO and technical baseline",
+          "Launch, measurement review, and handover"
+        ]
+      },
+      "deliverables": {
+        "enabled": true,
+        "eyebrow": "The scope, explained",
+        "title": "Everything in your starting package",
+        "description": "The items below describe the starter scope. We confirm your actual requirements and deliverables before work begins.",
+        "items": [
+          {
+            "title": "A joined-up website & SEO plan",
+            "description": "Plan the business pages around audience needs and relevant search topics.",
+            "points": [
+              "Up to 5 website pages planned",
+              "Up to 10 keyword themes researched",
+              "Content hierarchy and navigation agreed"
+            ]
+          },
+          {
+            "title": "Responsive website development",
+            "description": "Build the agreed pages and connect the important enquiry journeys.",
+            "points": [
+              "Mobile and desktop layouts",
+              "Supplied content and brand assets integrated",
+              "One standard enquiry form"
+            ]
+          },
+          {
+            "title": "Page-level SEO foundation",
+            "description": "Include the core search information while the pages are being built.",
+            "points": [
+              "Page titles and meta descriptions",
+              "Heading structure and internal links",
+              "Image alt-text for supplied assets"
+            ]
+          },
+          {
+            "title": "Technical & measurement review",
+            "description": "Check the core discovery signals and the setup used to review the website after launch.",
+            "points": [
+              "Sitemap and indexing checks",
+              "Analytics and Search Console setup review",
+              "Mobile and performance recommendations"
+            ]
+          },
+          {
+            "title": "Launch & practical handover",
+            "description": "Review the experience, consolidate feedback, and agree the next priorities.",
+            "points": [
+              "One consolidated feedback round",
+              "Form and page checks before launch",
+              "Handover and prioritised next steps"
+            ]
+          }
+        ]
+      },
+      "benefits": {
+        "enabled": true,
+        "eyebrow": "A purposeful starting point",
+        "title": "A practical way to move your business forward",
+        "items": [
+          {
+            "title": "A defined starting scope",
+            "description": "Understand the work included before the project starts."
+          },
+          {
+            "title": "A consistent experience",
+            "description": "Keep content, structure, and user journeys aligned with your business."
+          },
+          {
+            "title": "A collaborative process",
+            "description": "Share feedback at agreed review points and stay informed."
+          },
+          {
+            "title": "Room for the next step",
+            "description": "Plan additional work around your priorities after the starter scope."
+          }
+        ]
+      },
+      "audience": {
+        "enabled": true,
+        "title": "Is this package right for you?",
+        "description": "Businesses that want a new starter website and a focused SEO setup in one engagement.",
+        "items": [
+          "You have a focused business goal and a clear point of contact.",
+          "You want an agreed starter scope before expanding the work.",
+          "You can provide the content and access needed for delivery."
+        ]
+      },
+      "process": {
+        "enabled": true,
+        "eyebrow": "From enquiry to delivery",
+        "title": "How your package gets started",
+        "steps": [
+          {
+            "title": "Share your requirements",
+            "description": "Tell us what you need, your starting point, and any important constraints."
+          },
+          {
+            "title": "Confirm scope & billing",
+            "description": "Review the deliverables, exclusions, timeline, and commercial terms together."
+          },
+          {
+            "title": "Create & review",
+            "description": "We work through the agreed scope and collect feedback at planned checkpoints."
+          },
+          {
+            "title": "Deliver & plan ahead",
+            "description": "Receive the agreed handover and discuss any future work separately."
+          }
+        ]
+      },
+      "requirements": {
+        "enabled": true,
+        "title": "What we’ll need from you",
+        "description": "Having these ready helps us scope the work accurately and avoid unnecessary delays.",
+        "items": [
+          "Business goals, target services, and locations",
+          "Logo and approved text and images",
+          "Domain, hosting, and relevant platform access",
+          "A point of contact for coordinated reviews"
+        ]
+      },
+      "exclusions": {
+        "enabled": true,
+        "title": "What is outside this starting price?",
+        "description": "These items can change the scope or require separate services. We discuss them before committing to the work.",
+        "items": [
+          "Domain, hosting, paid assets, and advertising spend",
+          "Ecommerce, complex integrations, or custom applications",
+          "Extra pages or campaigns beyond the agreed starter scope",
+          "Ongoing SEO and maintenance unless separately agreed"
+        ]
+      },
+      "addons": {
+        "enabled": true,
+        "title": "Need a little more?",
+        "description": "Tell us about any additional requirements. Optional work is scoped and quoted separately.",
+        "items": [
+          "Additional service or location pages",
+          "Ongoing search and content support",
+          "Ecommerce and business integrations",
+          "Website care and maintenance"
+        ]
+      },
+      "timeline": {
+        "enabled": true,
+        "title": "A timeline built around your brief",
+        "description": "We confirm the delivery schedule after reviewing your content, access, requirements, and feedback availability. The starting price does not imply a fixed delivery date.",
+        "steps": [
+          "Requirements and access reviewed",
+          "Scope and schedule agreed",
+          "Delivery checkpoints planned",
+          "Handover and next priorities confirmed"
+        ]
+      },
+      "faq": {
+        "enabled": true,
+        "title": "A few questions before you begin",
+        "items": [
+          {
+            "question": "Is the displayed amount the final price?",
+            "answer": "The starting amount of {{price}} is the entry price for an agreed starter scope. We confirm the final deliverables, price, billing, and any additional costs after reviewing your brief."
+          },
+          {
+            "question": "How is this package billed?",
+            "answer": "Billing terms are confirmed in your proposal before work begins. Use the enquiry form to discuss the arrangement that fits your project."
+          },
+          {
+            "question": "Can I change what is included?",
+            "answer": "Yes. Share your requirements and we can propose an adjusted scope. Extra pages, integrations, campaigns, or ongoing support may change the price."
+          },
+          {
+            "question": "How soon can the work be completed?",
+            "answer": "The schedule depends on the agreed scope, content readiness, access, and review turnaround. We confirm a practical timeline after discovery."
+          },
+          {
+            "question": "What happens after the starter scope is delivered?",
+            "answer": "We complete the agreed handover and explain the next priorities. Ongoing maintenance, SEO, content, or additional development can be discussed as a separate engagement."
+          },
+          {
+            "question": "How do I get started?",
+            "answer": "Send your name, contact details, and requirements through the package enquiry form. Our team will follow up to review the scope and next steps."
+          }
+        ]
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Let’s plan your package",
+        "description": "Share your requirements and we’ll confirm the scope, timeline, and price.",
+        "service": "SEO + Website Package"
+      },
+      "closingCta": {
+        "enabled": true,
+        "title": "A clear next step starts with a conversation.",
+        "description": "Bring your requirements. We’ll help you shape the right starting scope.",
+        "label": "Enquire about this package"
+      },
+      "related": {
+        "enabled": true,
+        "title": "Explore your other starting points",
+        "slugs": [
+          "seo-package",
+          "website-development-package"
+        ]
+      },
+      "seo": {
+        "title": "{{title}} from {{price}} | Digitonix",
+        "description": "Explore {{title}} starting at {{price}}. Review the starter scope, deliverables, process, and options, then enquire for a confirmed proposal.",
+        "keywords": [
+          "SEO + Website Package",
+          "Digitonix packages",
+          "website development"
+        ]
+      },
+      "priceOnRequest": false
+    },
+    {
+      "slug": "crm-development-package",
+      "title": "CRM Development Package",
+      "shortTitle": "CRM Development",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": false,
+      "category": "crm",
+      "price": 0,
+      "currency": "INR",
+      "priceLabel": "Tailored pricing",
+      "billingLabel": "",
+      "billingNote": "Final scope, timeline, and billing are confirmed after reviewing your requirements.",
+      "hero": {
+        "eyebrow": "Scoped around your requirements",
+        "title": "Bring your leads, customers, and workflows together.",
+        "description": "Plan a focused customer relationship management solution around your contacts, sales pipeline, roles, and reporting needs. Scope the modules before choosing the implementation.",
+        "image": "",
+        "imageAlt": "CRM Development Package",
+        "primaryLabel": "Discuss this package",
+        "secondaryLabel": "Explore what’s included"
+      },
+      "summary": "Businesses that want a CRM shaped around the way their team works.",
+      "menuDescription": "Plan a focused customer relationship management solution around your contacts, sales pipeline, roles, and reporting needs. Scope the modules before choosing the implementation.",
+      "menuInclusions": [
+        "Contact and lead-management planning",
+        "A sales pipeline tailored to your process",
+        "Role and access requirements",
+        "Reporting and dashboard scope",
+        "Integration and data-migration review",
+        "Testing, handover, and team walkthrough"
+      ],
+      "overview": {
+        "enabled": true,
+        "eyebrow": "Start with a clear plan",
+        "title": "A package built around your crm development needs",
+        "description": "Plan a focused customer relationship management solution around your contacts, sales pipeline, roles, and reporting needs. Scope the modules before choosing the implementation.",
+        "points": [
+          "Contact and lead-management planning",
+          "A sales pipeline tailored to your process",
+          "Role and access requirements",
+          "Reporting and dashboard scope",
+          "Integration and data-migration review",
+          "Testing, handover, and team walkthrough"
+        ]
+      },
+      "deliverables": {
+        "enabled": true,
+        "eyebrow": "The scope, explained",
+        "title": "Build the right scope before you begin",
+        "description": "These are the workstreams we can discuss for your proposal. Features, quantities, timelines, and pricing are agreed after discovery.",
+        "items": [
+          {
+            "title": "Discovery & workflow mapping",
+            "description": "Map the people, processes, and information your CRM needs to support.",
+            "points": [
+              "Sales and customer workflows reviewed",
+              "User roles and permissions discussed",
+              "Priority modules and fields agreed"
+            ]
+          },
+          {
+            "title": "Contacts, leads & pipeline",
+            "description": "Organise customer information and the core sales journey.",
+            "points": [
+              "Contact and lead record structure",
+              "Agreed pipeline stages and ownership",
+              "Search, filters, and activity requirements"
+            ]
+          },
+          {
+            "title": "Dashboards & reporting",
+            "description": "Define the information your team needs to make decisions.",
+            "points": [
+              "Priority dashboard views",
+              "Agreed reports and filters",
+              "Export and data-access needs"
+            ]
+          },
+          {
+            "title": "Integrations & data planning",
+            "description": "Review how the CRM should connect with your business tools.",
+            "points": [
+              "Integration requirements documented",
+              "Existing data and import scope reviewed",
+              "Third-party access and costs identified"
+            ]
+          },
+          {
+            "title": "Testing & handover",
+            "description": "Prepare the agreed workflows and your team for launch.",
+            "points": [
+              "Role and workflow testing",
+              "Documentation and access handover",
+              "A guided team walkthrough"
+            ]
+          }
+        ]
+      },
+      "benefits": {
+        "enabled": true,
+        "eyebrow": "A purposeful starting point",
+        "title": "A practical way to move your business forward",
+        "items": [
+          {
+            "title": "A defined starting scope",
+            "description": "Understand the work included before the project starts."
+          },
+          {
+            "title": "A consistent experience",
+            "description": "Keep content, structure, and user journeys aligned with your business."
+          },
+          {
+            "title": "A collaborative process",
+            "description": "Share feedback at agreed review points and stay informed."
+          },
+          {
+            "title": "Room for the next step",
+            "description": "Plan additional work around your priorities after the starter scope."
+          }
+        ]
+      },
+      "audience": {
+        "enabled": true,
+        "title": "Is this package right for you?",
+        "description": "Businesses that want a CRM shaped around the way their team works.",
+        "items": [
+          "You have a focused business goal and a clear point of contact.",
+          "You want an agreed starter scope before expanding the work.",
+          "You can provide the content and access needed for delivery."
+        ]
+      },
+      "process": {
+        "enabled": true,
+        "eyebrow": "From enquiry to delivery",
+        "title": "How your package gets started",
+        "steps": [
+          {
+            "title": "Share your requirements",
+            "description": "Tell us what you need, your starting point, and any important constraints."
+          },
+          {
+            "title": "Confirm scope & billing",
+            "description": "Review the deliverables, exclusions, timeline, and commercial terms together."
+          },
+          {
+            "title": "Create & review",
+            "description": "We work through the agreed scope and collect feedback at planned checkpoints."
+          },
+          {
+            "title": "Deliver & plan ahead",
+            "description": "Receive the agreed handover and discuss any future work separately."
+          }
+        ]
+      },
+      "requirements": {
+        "enabled": true,
+        "title": "What we’ll need from you",
+        "description": "Having these ready helps us scope the work accurately and avoid unnecessary delays.",
+        "items": [
+          "Your sales process and existing tools",
+          "The users, roles, and modules you need",
+          "Sample data with sensitive information removed",
+          "Integration details and a review contact"
+        ]
+      },
+      "exclusions": {
+        "enabled": true,
+        "title": "What is outside this starting price?",
+        "description": "These items can change the scope or require separate services. We discuss them before committing to the work.",
+        "items": [
+          "Third-party subscriptions and platform licences",
+          "Unscoped integrations or historical-data cleanup",
+          "Custom modules outside the agreed proposal",
+          "Ongoing support unless included in the proposal"
+        ]
+      },
+      "addons": {
+        "enabled": true,
+        "title": "Need a little more?",
+        "description": "Tell us about any additional requirements. Optional work is scoped and quoted separately.",
+        "items": [
+          "Additional CRM modules",
+          "Automation and custom integrations",
+          "Data migration and cleanup",
+          "Ongoing support and improvements"
+        ]
+      },
+      "timeline": {
+        "enabled": true,
+        "title": "A timeline built around your brief",
+        "description": "We confirm the delivery schedule after reviewing your content, access, requirements, and feedback availability. The starting price does not imply a fixed delivery date.",
+        "steps": [
+          "Requirements and access reviewed",
+          "Scope and schedule agreed",
+          "Delivery checkpoints planned",
+          "Handover and next priorities confirmed"
+        ]
+      },
+      "faq": {
+        "enabled": true,
+        "title": "A few questions before you begin",
+        "items": [
+          {
+            "question": "How much does this package cost?",
+            "answer": "This package is quoted after a requirements review. We agree the features, delivery scope, timeline, billing, and third-party costs before work begins."
+          },
+          {
+            "question": "How is this package billed?",
+            "answer": "Billing terms are confirmed in your proposal before work begins. Use the enquiry form to discuss the arrangement that fits your project."
+          },
+          {
+            "question": "Can I change what is included?",
+            "answer": "Yes. Share your requirements and we can propose an adjusted scope. Extra pages, integrations, campaigns, or ongoing support may change the price."
+          },
+          {
+            "question": "How soon can the work be completed?",
+            "answer": "The schedule depends on the agreed scope, content readiness, access, and review turnaround. We confirm a practical timeline after discovery."
+          },
+          {
+            "question": "What happens after the starter scope is delivered?",
+            "answer": "We complete the agreed handover and explain the next priorities. Ongoing maintenance, SEO, content, or additional development can be discussed as a separate engagement."
+          },
+          {
+            "question": "How do I get started?",
+            "answer": "Send your name, contact details, and requirements through the package enquiry form. Our team will follow up to review the scope and next steps."
+          }
+        ]
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Let’s plan your package",
+        "description": "Share your requirements and we’ll confirm the scope, timeline, and price.",
+        "service": "CRM Development Package"
+      },
+      "closingCta": {
+        "enabled": true,
+        "title": "A clear next step starts with a conversation.",
+        "description": "Bring your requirements. We’ll help you shape the right starting scope.",
+        "label": "Enquire about this package"
+      },
+      "related": {
+        "enabled": true,
+        "title": "Explore your other starting points",
+        "slugs": [
+          "seo-package",
+          "website-development-package",
+          "seo-website-package"
+        ]
+      },
+      "seo": {
+        "title": "{{title}} | Tailored Package | Digitonix",
+        "description": "Plan a focused customer relationship management solution around your contacts, sales pipeline, roles, and reporting needs. Scope the modules before choosing the implementation.",
+        "keywords": [
+          "CRM Development Package",
+          "Digitonix packages",
+          "crm"
+        ]
+      },
+      "priceOnRequest": true
+    },
+    {
+      "slug": "ecommerce-development-package",
+      "title": "Ecommerce Development Package",
+      "shortTitle": "Ecommerce Development",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": false,
+      "category": "ecommerce",
+      "price": 0,
+      "currency": "INR",
+      "priceLabel": "Tailored pricing",
+      "billingLabel": "",
+      "billingNote": "Final scope, timeline, and billing are confirmed after reviewing your requirements.",
+      "hero": {
+        "eyebrow": "Scoped around your requirements",
+        "title": "Create a connected shopping experience.",
+        "description": "Build an ecommerce scope around your catalogue, payments, fulfilment, and content needs. Review the customer journey and operations before choosing a platform and final deliverables.",
+        "image": "",
+        "imageAlt": "Ecommerce Development Package",
+        "primaryLabel": "Discuss this package",
+        "secondaryLabel": "Explore what’s included"
+      },
+      "summary": "Businesses planning an online store with a clear product, order, and checkout journey.",
+      "menuDescription": "Build an ecommerce scope around your catalogue, payments, fulfilment, and content needs. Review the customer journey and operations before choosing a platform and final deliverables.",
+      "menuInclusions": [
+        "Store and catalogue planning",
+        "Responsive shopping journeys",
+        "Product and category setup scope",
+        "Checkout and payment-provider review",
+        "Shipping and order-flow requirements",
+        "Store testing and handover"
+      ],
+      "overview": {
+        "enabled": true,
+        "eyebrow": "Start with a clear plan",
+        "title": "A package built around your ecommerce development needs",
+        "description": "Build an ecommerce scope around your catalogue, payments, fulfilment, and content needs. Review the customer journey and operations before choosing a platform and final deliverables.",
+        "points": [
+          "Store and catalogue planning",
+          "Responsive shopping journeys",
+          "Product and category setup scope",
+          "Checkout and payment-provider review",
+          "Shipping and order-flow requirements",
+          "Store testing and handover"
+        ]
+      },
+      "deliverables": {
+        "enabled": true,
+        "eyebrow": "The scope, explained",
+        "title": "Build the right scope before you begin",
+        "description": "These are the workstreams we can discuss for your proposal. Features, quantities, timelines, and pricing are agreed after discovery.",
+        "items": [
+          {
+            "title": "Store strategy & structure",
+            "description": "Plan the catalogue and the journeys shoppers need.",
+            "points": [
+              "Product and category structure",
+              "Content and navigation planning",
+              "Platform and feature requirements"
+            ]
+          },
+          {
+            "title": "Shopping experience",
+            "description": "Shape product discovery and product-detail pages.",
+            "points": [
+              "Responsive store layouts",
+              "Agreed product-page elements",
+              "Search and filter requirements"
+            ]
+          },
+          {
+            "title": "Checkout & payments",
+            "description": "Review the route from basket to order confirmation.",
+            "points": [
+              "Checkout-flow planning",
+              "Agreed payment-provider integration",
+              "Customer notifications and order information"
+            ]
+          },
+          {
+            "title": "Store operations",
+            "description": "Connect the customer journey with your day-to-day operations.",
+            "points": [
+              "Shipping and tax requirements reviewed",
+              "Order and inventory workflow scope",
+              "Third-party service needs identified"
+            ]
+          },
+          {
+            "title": "Testing & launch",
+            "description": "Prepare the agreed store experience for release.",
+            "points": [
+              "Important shopping flows tested",
+              "Payment-provider test-mode checks",
+              "Admin walkthrough and handover"
+            ]
+          }
+        ]
+      },
+      "benefits": {
+        "enabled": true,
+        "eyebrow": "A purposeful starting point",
+        "title": "A practical way to move your business forward",
+        "items": [
+          {
+            "title": "A defined starting scope",
+            "description": "Understand the work included before the project starts."
+          },
+          {
+            "title": "A consistent experience",
+            "description": "Keep content, structure, and user journeys aligned with your business."
+          },
+          {
+            "title": "A collaborative process",
+            "description": "Share feedback at agreed review points and stay informed."
+          },
+          {
+            "title": "Room for the next step",
+            "description": "Plan additional work around your priorities after the starter scope."
+          }
+        ]
+      },
+      "audience": {
+        "enabled": true,
+        "title": "Is this package right for you?",
+        "description": "Businesses planning an online store with a clear product, order, and checkout journey.",
+        "items": [
+          "You have a focused business goal and a clear point of contact.",
+          "You want an agreed starter scope before expanding the work.",
+          "You can provide the content and access needed for delivery."
+        ]
+      },
+      "process": {
+        "enabled": true,
+        "eyebrow": "From enquiry to delivery",
+        "title": "How your package gets started",
+        "steps": [
+          {
+            "title": "Share your requirements",
+            "description": "Tell us what you need, your starting point, and any important constraints."
+          },
+          {
+            "title": "Confirm scope & billing",
+            "description": "Review the deliverables, exclusions, timeline, and commercial terms together."
+          },
+          {
+            "title": "Create & review",
+            "description": "We work through the agreed scope and collect feedback at planned checkpoints."
+          },
+          {
+            "title": "Deliver & plan ahead",
+            "description": "Receive the agreed handover and discuss any future work separately."
+          }
+        ]
+      },
+      "requirements": {
+        "enabled": true,
+        "title": "What we’ll need from you",
+        "description": "Having these ready helps us scope the work accurately and avoid unnecessary delays.",
+        "items": [
+          "Product catalogue and content",
+          "Brand assets and store policies",
+          "Payment-provider and fulfilment details",
+          "Domain, hosting, or platform access"
+        ]
+      },
+      "exclusions": {
+        "enabled": true,
+        "title": "What is outside this starting price?",
+        "description": "These items can change the scope or require separate services. We discuss them before committing to the work.",
+        "items": [
+          "Platform, hosting, domain, or payment-provider fees",
+          "Product photography and professional copywriting",
+          "Complex marketplace or ERP features unless scoped",
+          "Unagreed integrations or ongoing store operations"
+        ]
+      },
+      "addons": {
+        "enabled": true,
+        "title": "Need a little more?",
+        "description": "Tell us about any additional requirements. Optional work is scoped and quoted separately.",
+        "items": [
+          "Larger catalogue setup",
+          "Advanced search and recommendations",
+          "ERP and fulfilment integrations",
+          "Store care and conversion improvements"
+        ]
+      },
+      "timeline": {
+        "enabled": true,
+        "title": "A timeline built around your brief",
+        "description": "We confirm the delivery schedule after reviewing your content, access, requirements, and feedback availability. The starting price does not imply a fixed delivery date.",
+        "steps": [
+          "Requirements and access reviewed",
+          "Scope and schedule agreed",
+          "Delivery checkpoints planned",
+          "Handover and next priorities confirmed"
+        ]
+      },
+      "faq": {
+        "enabled": true,
+        "title": "A few questions before you begin",
+        "items": [
+          {
+            "question": "How much does this package cost?",
+            "answer": "This package is quoted after a requirements review. We agree the features, delivery scope, timeline, billing, and third-party costs before work begins."
+          },
+          {
+            "question": "How is this package billed?",
+            "answer": "Billing terms are confirmed in your proposal before work begins. Use the enquiry form to discuss the arrangement that fits your project."
+          },
+          {
+            "question": "Can I change what is included?",
+            "answer": "Yes. Share your requirements and we can propose an adjusted scope. Extra pages, integrations, campaigns, or ongoing support may change the price."
+          },
+          {
+            "question": "How soon can the work be completed?",
+            "answer": "The schedule depends on the agreed scope, content readiness, access, and review turnaround. We confirm a practical timeline after discovery."
+          },
+          {
+            "question": "What happens after the starter scope is delivered?",
+            "answer": "We complete the agreed handover and explain the next priorities. Ongoing maintenance, SEO, content, or additional development can be discussed as a separate engagement."
+          },
+          {
+            "question": "How do I get started?",
+            "answer": "Send your name, contact details, and requirements through the package enquiry form. Our team will follow up to review the scope and next steps."
+          }
+        ]
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Let’s plan your package",
+        "description": "Share your requirements and we’ll confirm the scope, timeline, and price.",
+        "service": "Ecommerce Development Package"
+      },
+      "closingCta": {
+        "enabled": true,
+        "title": "A clear next step starts with a conversation.",
+        "description": "Bring your requirements. We’ll help you shape the right starting scope.",
+        "label": "Enquire about this package"
+      },
+      "related": {
+        "enabled": true,
+        "title": "Explore your other starting points",
+        "slugs": [
+          "seo-package",
+          "website-development-package",
+          "seo-website-package"
+        ]
+      },
+      "seo": {
+        "title": "{{title}} | Tailored Package | Digitonix",
+        "description": "Build an ecommerce scope around your catalogue, payments, fulfilment, and content needs. Review the customer journey and operations before choosing a platform and final deliverables.",
+        "keywords": [
+          "Ecommerce Development Package",
+          "Digitonix packages",
+          "ecommerce"
+        ]
+      },
+      "priceOnRequest": true
+    },
+    {
+      "slug": "website-care-package",
+      "title": "Website Care & Maintenance",
+      "shortTitle": "Website Care",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": false,
+      "category": "maintenance",
+      "price": 0,
+      "currency": "INR",
+      "priceLabel": "Tailored pricing",
+      "billingLabel": "",
+      "billingNote": "Final scope, timeline, and billing are confirmed after reviewing your requirements.",
+      "hero": {
+        "eyebrow": "Scoped around your requirements",
+        "title": "Keep your website ready for the next chapter.",
+        "description": "Review the website you already have and define a practical care scope. Agree the update tasks, backup approach, review cadence, and communication process before support begins.",
+        "image": "",
+        "imageAlt": "Website Care & Maintenance",
+        "primaryLabel": "Discuss this package",
+        "secondaryLabel": "Explore what’s included"
+      },
+      "summary": "Businesses that need an agreed plan for website updates, checks, and improvements.",
+      "menuDescription": "Review the website you already have and define a practical care scope. Agree the update tasks, backup approach, review cadence, and communication process before support begins.",
+      "menuInclusions": [
+        "Existing website health review",
+        "Update and maintenance scope",
+        "Backup and recovery planning",
+        "Agreed content-update tasks",
+        "Performance and availability checks",
+        "A clear support and escalation process"
+      ],
+      "overview": {
+        "enabled": true,
+        "eyebrow": "Start with a clear plan",
+        "title": "A package built around your website care needs",
+        "description": "Review the website you already have and define a practical care scope. Agree the update tasks, backup approach, review cadence, and communication process before support begins.",
+        "points": [
+          "Existing website health review",
+          "Update and maintenance scope",
+          "Backup and recovery planning",
+          "Agreed content-update tasks",
+          "Performance and availability checks",
+          "A clear support and escalation process"
+        ]
+      },
+      "deliverables": {
+        "enabled": true,
+        "eyebrow": "The scope, explained",
+        "title": "Build the right scope before you begin",
+        "description": "These are the workstreams we can discuss for your proposal. Features, quantities, timelines, and pricing are agreed after discovery.",
+        "items": [
+          {
+            "title": "Website review & onboarding",
+            "description": "Understand the existing stack, access, and risks.",
+            "points": [
+              "Website and platform review",
+              "Hosting and access requirements",
+              "Priority maintenance needs"
+            ]
+          },
+          {
+            "title": "Updates & change planning",
+            "description": "Agree how routine updates and small changes will be handled.",
+            "points": [
+              "Applicable software-update scope",
+              "Content-update requirements",
+              "Review and approval process"
+            ]
+          },
+          {
+            "title": "Backup & recovery approach",
+            "description": "Plan how the website can be restored if a problem occurs.",
+            "points": [
+              "Existing backups and access reviewed",
+              "Retention and storage needs discussed",
+              "A recovery approach agreed"
+            ]
+          },
+          {
+            "title": "Performance & health checks",
+            "description": "Define the checks that matter for your website.",
+            "points": [
+              "Performance and uptime review scope",
+              "Important forms and journeys checked",
+              "Issues and recommendations documented"
+            ]
+          },
+          {
+            "title": "Support & reporting",
+            "description": "Set a useful way to raise issues and review progress.",
+            "points": [
+              "Support channels and availability agreed",
+              "Task and escalation workflow",
+              "An agreed activity summary"
+            ]
+          }
+        ]
+      },
+      "benefits": {
+        "enabled": true,
+        "eyebrow": "A purposeful starting point",
+        "title": "A practical way to move your business forward",
+        "items": [
+          {
+            "title": "A defined starting scope",
+            "description": "Understand the work included before the project starts."
+          },
+          {
+            "title": "A consistent experience",
+            "description": "Keep content, structure, and user journeys aligned with your business."
+          },
+          {
+            "title": "A collaborative process",
+            "description": "Share feedback at agreed review points and stay informed."
+          },
+          {
+            "title": "Room for the next step",
+            "description": "Plan additional work around your priorities after the starter scope."
+          }
+        ]
+      },
+      "audience": {
+        "enabled": true,
+        "title": "Is this package right for you?",
+        "description": "Businesses that need an agreed plan for website updates, checks, and improvements.",
+        "items": [
+          "You have a focused business goal and a clear point of contact.",
+          "You want an agreed starter scope before expanding the work.",
+          "You can provide the content and access needed for delivery."
+        ]
+      },
+      "process": {
+        "enabled": true,
+        "eyebrow": "From enquiry to delivery",
+        "title": "How your package gets started",
+        "steps": [
+          {
+            "title": "Share your requirements",
+            "description": "Tell us what you need, your starting point, and any important constraints."
+          },
+          {
+            "title": "Confirm scope & billing",
+            "description": "Review the deliverables, exclusions, timeline, and commercial terms together."
+          },
+          {
+            "title": "Create & review",
+            "description": "We work through the agreed scope and collect feedback at planned checkpoints."
+          },
+          {
+            "title": "Deliver & plan ahead",
+            "description": "Receive the agreed handover and discuss any future work separately."
+          }
+        ]
+      },
+      "requirements": {
+        "enabled": true,
+        "title": "What we’ll need from you",
+        "description": "Having these ready helps us scope the work accurately and avoid unnecessary delays.",
+        "items": [
+          "Current website, hosting, and platform details",
+          "Relevant owner or administrator access",
+          "Known issues and required content updates",
+          "An agreed contact for approvals"
+        ]
+      },
+      "exclusions": {
+        "enabled": true,
+        "title": "What is outside this starting price?",
+        "description": "These items can change the scope or require separate services. We discuss them before committing to the work.",
+        "items": [
+          "Major redesigns or new application features",
+          "Third-party licences, hosting, or domain renewals",
+          "Incident recovery beyond the agreed support scope",
+          "Unspecified response-time or uptime commitments"
+        ]
+      },
+      "addons": {
+        "enabled": true,
+        "title": "Need a little more?",
+        "description": "Tell us about any additional requirements. Optional work is scoped and quoted separately.",
+        "items": [
+          "Additional content updates",
+          "Performance improvement work",
+          "New pages and features",
+          "Extended support arrangements"
+        ]
+      },
+      "timeline": {
+        "enabled": true,
+        "title": "A timeline built around your brief",
+        "description": "We confirm the delivery schedule after reviewing your content, access, requirements, and feedback availability. The starting price does not imply a fixed delivery date.",
+        "steps": [
+          "Requirements and access reviewed",
+          "Scope and schedule agreed",
+          "Delivery checkpoints planned",
+          "Handover and next priorities confirmed"
+        ]
+      },
+      "faq": {
+        "enabled": true,
+        "title": "A few questions before you begin",
+        "items": [
+          {
+            "question": "How much does this package cost?",
+            "answer": "This package is quoted after a requirements review. We agree the features, delivery scope, timeline, billing, and third-party costs before work begins."
+          },
+          {
+            "question": "How is this package billed?",
+            "answer": "Billing terms are confirmed in your proposal before work begins. Use the enquiry form to discuss the arrangement that fits your project."
+          },
+          {
+            "question": "Can I change what is included?",
+            "answer": "Yes. Share your requirements and we can propose an adjusted scope. Extra pages, integrations, campaigns, or ongoing support may change the price."
+          },
+          {
+            "question": "How soon can the work be completed?",
+            "answer": "The schedule depends on the agreed scope, content readiness, access, and review turnaround. We confirm a practical timeline after discovery."
+          },
+          {
+            "question": "What happens after the starter scope is delivered?",
+            "answer": "We complete the agreed handover and explain the next priorities. Ongoing maintenance, SEO, content, or additional development can be discussed as a separate engagement."
+          },
+          {
+            "question": "How do I get started?",
+            "answer": "Send your name, contact details, and requirements through the package enquiry form. Our team will follow up to review the scope and next steps."
+          }
+        ]
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Let’s plan your package",
+        "description": "Share your requirements and we’ll confirm the scope, timeline, and price.",
+        "service": "Website Care & Maintenance"
+      },
+      "closingCta": {
+        "enabled": true,
+        "title": "A clear next step starts with a conversation.",
+        "description": "Bring your requirements. We’ll help you shape the right starting scope.",
+        "label": "Enquire about this package"
+      },
+      "related": {
+        "enabled": true,
+        "title": "Explore your other starting points",
+        "slugs": [
+          "seo-package",
+          "website-development-package",
+          "seo-website-package"
+        ]
+      },
+      "seo": {
+        "title": "{{title}} | Tailored Package | Digitonix",
+        "description": "Review the website you already have and define a practical care scope. Agree the update tasks, backup approach, review cadence, and communication process before support begins.",
+        "keywords": [
+          "Website Care & Maintenance",
+          "Digitonix packages",
+          "maintenance"
+        ]
+      },
+      "priceOnRequest": true
+    }
+  ]
+}

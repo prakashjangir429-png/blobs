@@ -2,9 +2,11 @@
 import { Metadata } from "next";
 import TechnologiesPage from "@/components/technologies/technologies";
 import { techCategories  } from "@/data/techData";
-import { technologies } from "@/data/technologies.json";
+import { pageContent } from "@/lib/server/content";
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
+  const { technologies } = await pageContent("technologies");
   const title = "Technology Stack & Expertise | Web, Mobile, Cloud & AI Technologies | Digitonix";
   const description =
     "Explore Digitonix's comprehensive technology stack including React, Next.js, Node.js, Python, AWS, Flutter, AI/ML, and more. 55+ experts delivering enterprise-grade solutions with cutting-edge technologies.";
@@ -112,7 +114,8 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default function Technologies() {
+export default async function Technologies() {
+  const { technologies } = await pageContent("technologies");
   const allTechnologies = technologies;
 
   // Generate structured data
@@ -222,7 +225,7 @@ export default function Technologies() {
           __html: JSON.stringify(schema),
         }}
       />
-      <TechnologiesPage />
+      <TechnologiesPage initialTechnologies={technologies} />
     </>
   );
 }

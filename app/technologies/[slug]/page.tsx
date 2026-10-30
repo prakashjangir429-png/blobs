@@ -1,5 +1,6 @@
 // app/technologies/[slug]/page.tsx (Server Component)
-import technologiesData from "@/data/technologies.json";
+import { pageContent } from "@/lib/server/content";
+export const dynamic = "force-dynamic";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -64,6 +65,7 @@ import { CaseStudiesSection, FAQSection, FeaturesSection, OverviewSection, Prici
 // Generate metadata for each technology
 export async function generateMetadata({ params }: { params: { slug: string } }) {
     const { slug } = await params
+    const technologiesData = await pageContent("technologies");
     const tech = technologiesData.technologies.find((t) => t.slug == slug);
 
     const seo = technologiesData?.seo.find((s) => s.slug == slug);
@@ -92,6 +94,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 
 export default async function TechnologyDetailPage({ params }: { params: { slug: string } }) {
     const { slug } = await params
+    const technologiesData = await pageContent("technologies");
 
     const tech = technologiesData.technologies.find((t) => t.slug == slug);
 

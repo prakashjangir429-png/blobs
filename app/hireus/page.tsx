@@ -10,7 +10,8 @@ import {
   faqs,
 } from "@/data/hire";
 import HireClient from "@/components/hireus/HireUs";
-import { technologies } from "@/data/technologies.json";
+import { pageContent } from "@/lib/server/content";
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
   const title = "Hire Top Developers & IT Professionals | Dedicated Teams | Digitonix";
@@ -119,7 +120,8 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default function HirePage() {
+export default async function HirePage() {
+  const { technologies } = await pageContent("technologies");
   // Calculate stats for schema and display
   const totalTechnologies = techStack.length;
   const totalBenefits = hireBenefits.length;

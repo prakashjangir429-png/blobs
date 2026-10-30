@@ -1,5 +1,8 @@
 "use client";
 
+import { usePageContent } from "@/hooks/use-page-content";
+import originalHireData from "@/data/hireus.json";
+import { hireRoles } from "@/data/hire-navigation";
 import LeadForm from "@/components/LeadForm";
 import { motion, useInView } from "framer-motion";
 import { useRef, useEffect, useState } from "react";
@@ -641,8 +644,8 @@ export function ServicesSection() {
       className="w-full bg-[#f4f6fb] py-16 md:py-20 overflow-hidden relative"
       style={{
         backgroundImage:
-          "radial-gradient(circle at 20% 50%, rgba(26,63,160,0.04) 0%, transparent 60%)," +
-          "radial-gradient(circle at 80% 20%, rgba(232,160,32,0.06) 0%, transparent 50%)",
+          "radial-gradient(circle at 20% 50%, rgba(26,63,160,0.2) 0%, transparent 60%)," +
+          "radial-gradient(circle at 80% 20%, rgba(232,160,32,0.2) 0%, transparent 50%)",
       }}
     >
       {/* Subtle grid */}
@@ -818,34 +821,18 @@ import { Database, Globe, Cpu, Server, Layers, GitBranch, BarChart } from "lucid
 import Link from "next/link";
 
 /* ── Developer roles (replace / extend as needed) ── */
-const developers = [
-  { label: "React Developer", icon: <Code2 size={16} /> },
-  { label: "Next.js Developer", icon: <Globe size={16} /> },
-  { label: "Node.js Developer", icon: <Server size={16} /> },
-  { label: "Flutter Developer", icon: <Smartphone size={16} /> },
-  { label: "React Native Dev", icon: <Layers size={16} /> },
-  { label: "Python Developer", icon: <Cpu size={16} /> },
-  { label: "Laravel Developer", icon: <Code2 size={16} /> },
-  { label: "WordPress Developer", icon: <Globe size={16} /> },
-  { label: "UI-UX Designer", icon: <Palette size={16} /> },
-  { label: "DevOps Engineer", icon: <GitBranch size={16} /> },
-  { label: "AWS Cloud Architect", icon: <Cloud size={16} /> },
-  { label: "Database Engineer", icon: <Database size={16} /> },
-  { label: "iOS Developer", icon: <Smartphone size={16} /> },
-  { label: "Android Developer", icon: <Smartphone size={16} /> },
-  { label: "Cybersecurity Expert", icon: <Shield size={16} /> },
-  { label: "Data Analyst", icon: <BarChart size={16} /> },
-];
+const developerIcons = [Code2, Globe, Server, Smartphone, Layers, Cpu, Code2, Globe, Palette, GitBranch, Cloud, Database, Smartphone, Smartphone, Shield, BarChart];
+const developers = hireRoles.map((role, index) => { const Icon = developerIcons[index]; return { label: role.label, icon: <Icon size={16} /> } });
 
 /* ── Hover Card ── */
-function HoverCard({ label, icon, index }: { label: string; icon: React.ReactNode; index: number }) {
+function HoverCard({ label, icon, index, slug }: { label: string; icon: React.ReactNode; index: number; slug?: string }) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-40px" });
 
   return (
-    <a
+    <motion.a
       ref={ref}
-      href={`/hireus/${label.toLowerCase().replace(/\s+/g, "-")}`}
+      href={`/hireus/${slug || hireRoles.find(role => role.label === label)?.slug || label.toLowerCase().replace(/\s+/g, "-")}`}
       initial={{ opacity: 0, y: 20, scale: 0.96 }}
       animate={inView ? { opacity: 1, y: 0, scale: 1 } : {}}
       transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1], delay: (index % 8) * 0.07 }}
@@ -877,12 +864,14 @@ function HoverCard({ label, icon, index }: { label: string; icon: React.ReactNod
         style={{ fontFamily: "DM Sans, sans-serif" }}>
         {label}
       </span>
-    </a>
+    </motion.a>
   );
 }
 
 /* ── Main Section ── */
 export function HireDevelopersSection() {
+  const liveHireData = usePageContent("hireus", originalHireData);
+  const developers = liveHireData.developers.map((dev, index) => { const Icon = developerIcons[index % developerIcons.length]; return { label: hireRoles.find(role => role.slug === dev.slug)?.label || `${dev.technology} Specialist`, slug: dev.slug, icon: <Icon size={16} /> } });
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
 
@@ -1053,7 +1042,7 @@ export function HireDevelopersSection() {
 
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-1">
               {developers.map((item, index) => (
-                <HoverCard key={index} label={item.label} icon={item.icon} index={index} />
+                <HoverCard key={index} slug={item.slug} label={item.label} icon={item.icon} index={index} />
               ))}
             </div>
 
@@ -1134,7 +1123,7 @@ function IndustryCard({
   const [hovered, setHovered] = useState(false);
 
   return (
-    <div
+    <motion.div
       ref={ref}
       onClick={() => setIsModalOpen(true)}
       transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1], delay: (index % 4) * 0.08 }}
@@ -1220,7 +1209,7 @@ function IndustryCard({
           {title}
         </h3>
       </div>
-    </div>
+    </motion.div>
   );
 }
 

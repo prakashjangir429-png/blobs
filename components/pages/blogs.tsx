@@ -1,21 +1,68 @@
-"use client"
+"use client";
 
-import { motion, useInView } from "framer-motion"
-import { useRef } from "react"
-import Image from "next/image"
-import { ArrowRight, Clock, Calendar, Tag, TrendingUp } from "lucide-react"
+import { blogImage } from "@/lib/blog-image";
+import { submitLead } from "@/lib/submit-lead";
+import { motion, useInView } from "framer-motion";
+import { useRef, useState } from "react";
+import Image from "next/image";
+import {
+  ArrowLeft,
+  ArrowRight,
+  Clock,
+  Calendar,
+  Tag,
+  TrendingUp,
+} from "lucide-react";
 
-const categoryColors: Record<string, { bg: string; text: string; border: string }> = {
-  "Web Development": { bg: "rgba(26,63,160,0.08)", text: "#1a3fa0", border: "rgba(26,63,160,0.15)" },
-  "Digital Marketing": { bg: "rgba(232,160,32,0.1)", text: "#b07010", border: "rgba(232,160,32,0.2)" },
-  "Technology": { bg: "rgba(41,82,204,0.08)", text: "#2952cc", border: "rgba(41,82,204,0.15)" },
-  "Mobile Development": { bg: "rgba(15,42,107,0.08)", text: "#0f2a6b", border: "rgba(15,42,107,0.15)" },
-  "AI & Innovation": { bg: "rgba(240,184,50,0.1)", text: "#b07010", border: "rgba(240,184,50,0.2)" },
-  "E-Commerce": { bg: "rgba(26,63,160,0.08)", text: "#1a3fa0", border: "rgba(26,63,160,0.15)" },
-}
+const categoryColors: Record<
+  string,
+  { bg: string; text: string; border: string }
+> = {
+  "Web Development": {
+    bg: "rgba(26,63,160,0.08)",
+    text: "#1a3fa0",
+    border: "rgba(26,63,160,0.15)",
+  },
+  "Digital Marketing": {
+    bg: "rgba(232,160,32,0.1)",
+    text: "#b07010",
+    border: "rgba(232,160,32,0.2)",
+  },
+  Technology: {
+    bg: "rgba(41,82,204,0.08)",
+    text: "#2952cc",
+    border: "rgba(41,82,204,0.15)",
+  },
+  "Mobile Development": {
+    bg: "rgba(15,42,107,0.08)",
+    text: "#0f2a6b",
+    border: "rgba(15,42,107,0.15)",
+  },
+  "AI & Innovation": {
+    bg: "rgba(240,184,50,0.1)",
+    text: "#b07010",
+    border: "rgba(240,184,50,0.2)",
+  },
+  "E-Commerce": {
+    bg: "rgba(26,63,160,0.08)",
+    text: "#1a3fa0",
+    border: "rgba(26,63,160,0.15)",
+  },
+};
 
-export function BlogCard({ title, excerpt, image, category, date, readTime, slug, index, views, featured }: any) {
-  const colors = categoryColors[category] || categoryColors["Web Development"]
+export function BlogCard({
+  title,
+  excerpt,
+  image,
+  category,
+  date,
+  readTime,
+  slug,
+  index,
+  views,
+  featured,
+}: any) {
+  const colors = categoryColors[category] || categoryColors["Web Development"];
 
   return (
     <article
@@ -31,7 +78,8 @@ export function BlogCard({ title, excerpt, image, category, date, readTime, slug
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-br-xl text-xs font-semibold uppercase tracking-wider
                        backdrop-blur-md border"
             style={{
-              background: "linear-gradient(135deg, rgba(232,160,32,0.95), rgba(240,184,50,0.95))",
+              background:
+                "linear-gradient(135deg, rgba(232,160,32,0.95), rgba(240,184,50,0.95))",
               borderColor: "rgba(232,160,32,0.3)",
               color: "#0f2a6b",
             }}
@@ -54,15 +102,14 @@ export function BlogCard({ title, excerpt, image, category, date, readTime, slug
         <div
           className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
           style={{
-            background: "linear-gradient(135deg, rgba(26,63,160,0.4), rgba(232,160,32,0.3))",
+            background:
+              "linear-gradient(135deg, rgba(26,63,160,0.4), rgba(232,160,32,0.3))",
           }}
         />
 
         {/* Category badge on image */}
         <div className="absolute -bottom-1 -right-1 z-10">
-          <span
-            className="inline-flex bg-slate-100 items-center gap-1.5 px-3 py-1.5 rounded-tl-xl text-xs font-bold uppercase"
-          >
+          <span className="inline-flex bg-slate-100 items-center gap-1.5 px-3 py-1.5 rounded-tl-xl text-xs font-bold uppercase">
             {category}
           </span>
         </div>
@@ -70,8 +117,10 @@ export function BlogCard({ title, excerpt, image, category, date, readTime, slug
 
       {/* Content */}
       <div className="p-5">
-        <h3 className="text-lg font-bold text-[#0f2a6b] leading-tight mb-2 line-clamp-2
-                       group-hover:text-[#1a3fa0] transition-colors duration-300">
+        <h3
+          className="text-lg font-bold text-[#0f2a6b] leading-tight mb-2 line-clamp-2
+                       group-hover:text-[#1a3fa0] transition-colors duration-300"
+        >
           {title}
         </h3>
 
@@ -102,7 +151,14 @@ export function BlogCard({ title, excerpt, image, category, date, readTime, slug
                        bg-[#f8f9fc] hover:bg-[#1a3fa0]/10 transition-colors duration-300"
             aria-label="Share article"
           >
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1a3fa0" strokeWidth="2">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#1a3fa0"
+              strokeWidth="2"
+            >
               <circle cx="18" cy="5" r="3" />
               <circle cx="6" cy="12" r="3" />
               <circle cx="18" cy="19" r="3" />
@@ -119,12 +175,36 @@ export function BlogCard({ title, excerpt, image, category, date, readTime, slug
         style={{ background: "linear-gradient(90deg, #1a3fa0, #e8a020)" }}
       />
     </article>
-  )
+  );
 }
 
-export default function BlogSection({blogPosts}) {
-  const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: "-60px" })
+export default function BlogSection({ blogPosts }: { blogPosts: any[] }) {
+  const track = useRef<HTMLDivElement>(null);
+  const [newsletterBusy, setNewsletterBusy] = useState(false);
+  const [newsletterMessage, setNewsletterMessage] = useState("");
+  async function subscribe(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (newsletterBusy) return;
+    const form = event.currentTarget;
+    setNewsletterBusy(true);
+    setNewsletterMessage("");
+    try {
+      await submitLead({
+        email: new FormData(form).get("email"),
+        kind: "newsletter",
+      });
+      form.reset();
+      setNewsletterMessage("Thank you! You are subscribed.");
+    } catch (error) {
+      setNewsletterMessage(
+        error instanceof Error ? error.message : "Please try again.",
+      );
+    } finally {
+      setNewsletterBusy(false);
+    }
+  }
+  const ref = useRef(null);
+  const inView = useInView(ref, { once: true, margin: "-60px" });
 
   return (
     <section
@@ -146,12 +226,15 @@ export default function BlogSection({blogPosts}) {
         {/* Header */}
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-8">
           <div className="max-w-2xl">
-
-            <h2
+            <motion.h2
               initial={{ opacity: 0, y: 20 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1], delay: 0.08 }}
-              className="text-3xl sm:text-4xl mb-3 xl:text-[2.4rem] font-semibold text-[#0f2a6b] leading-[1.18]"
+              transition={{
+                duration: 0.55,
+                ease: [0.22, 1, 0.36, 1],
+                delay: 0.08,
+              }}
+              className="text-3xl sm:text-4xl mb-3 font-semibold text-[#0f2a6b] leading-[1.18]"
             >
               <span
                 style={{
@@ -163,24 +246,32 @@ export default function BlogSection({blogPosts}) {
                 Digitonix
               </span>{" "}
               Blog & Resources
-            </h2>
+            </motion.h2>
 
-            <p
+            <motion.p
               initial={{ opacity: 0, y: 14 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: 0.14 }}
               className="text-[#4a5578] text-base sm:text-lg font-light leading-relaxed"
             >
               Expert insights on{" "}
-              <span className="font-semibold text-[#0f2a6b]">web development</span>,{" "}
-              <span className="font-semibold text-[#0f2a6b]">digital marketing</span>,{" "}
-              <span className="font-semibold text-[#0f2a6b]">mobile apps</span>, and{" "}
-              <span className="font-semibold text-[#0f2a6b]">AI solutions</span> to help your business grow.
-            </p>
+              <span className="font-semibold text-[#0f2a6b]">
+                web development
+              </span>
+              ,{" "}
+              <span className="font-semibold text-[#0f2a6b]">
+                digital marketing
+              </span>
+              ,{" "}
+              <span className="font-semibold text-[#0f2a6b]">mobile apps</span>,
+              and{" "}
+              <span className="font-semibold text-[#0f2a6b]">AI solutions</span>{" "}
+              to help your business grow.
+            </motion.p>
           </div>
 
           {/* View all button */}
-          <div
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.55, delay: 0.2 }}
@@ -199,30 +290,76 @@ export default function BlogSection({blogPosts}) {
                 className="group-hover:translate-x-1 transition-transform duration-300"
               />
             </a>
-          </div>
+          </motion.div>
         </div>
 
         {/* Blog Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div
+          ref={track}
+          aria-label="Latest blog slider"
+          className="flex snap-x snap-mandatory gap-6 overflow-x-auto pb-5 [scrollbar-width:none] motion-safe:scroll-smooth"
+        >
           {blogPosts?.map((post, index) => (
-            <BlogCard
-              key={post.id}
-              title={post.title}
-              excerpt={post.excerpt}
-              image={post.featuredImage}
-              category={post.category}
-              date={post.date}
-              readTime={post.readTime}
-              slug={post.slug}
-              views={post.views}
-              featured={post.featured}
-              index={index}
-            />
+            <div
+              key={post.id || post._id || post.slug}
+              className="w-[88%] shrink-0 snap-start sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)]"
+            >
+              <BlogCard
+                key={post.id}
+                title={post.title}
+                excerpt={post.excerpt}
+                image={blogImage([post.featuredImage, post.image])}
+                category={
+                  typeof post.category === "object"
+                    ? post.category?.name || "Technology"
+                    : post.categoryName || post.category || "Technology"
+                }
+                date={post.date}
+                readTime={post.readTime}
+                slug={post.slug}
+                views={post.views}
+                featured={post.featured}
+                index={index}
+              />
+            </div>
           ))}
         </div>
 
+        <div className="mb-5 flex justify-end gap-2">
+          <button
+            aria-label="Previous articles"
+            onClick={() =>
+              track.current?.scrollBy({
+                left: -(track.current.clientWidth + 24),
+                behavior: window.matchMedia("(prefers-reduced-motion: reduce)")
+                  .matches
+                  ? "instant"
+                  : "smooth",
+              })
+            }
+            className="grid size-10 place-items-center rounded-full border border-slate-200 bg-white text-[#6d83a5] hover:bg-slate-50"
+          >
+            <ArrowLeft size={17} />
+          </button>
+          <button
+            aria-label="Next articles"
+            onClick={() =>
+              track.current?.scrollBy({
+                left: track.current.clientWidth + 24,
+                behavior: window.matchMedia("(prefers-reduced-motion: reduce)")
+                  .matches
+                  ? "instant"
+                  : "smooth",
+              })
+            }
+            className="grid size-10 place-items-center rounded-full border border-slate-200 bg-white text-[#6d83a5] hover:bg-slate-50"
+          >
+            <ArrowRight size={17} />
+          </button>
+        </div>
+
         {/* Bottom newsletter CTA */}
-        <div
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -232,7 +369,8 @@ export default function BlogSection({blogPosts}) {
           <div
             className="relative rounded-2xl p-8 sm:p-10 overflow-hidden"
             style={{
-              background: "linear-gradient(135deg, rgba(26,63,160,0.03), rgba(232,160,32,0.03))",
+              background:
+                "linear-gradient(135deg, rgba(26,63,160,0.03), rgba(232,160,32,0.03))",
               border: "1px solid rgba(26,63,160,0.08)",
             }}
           >
@@ -251,12 +389,18 @@ export default function BlogSection({blogPosts}) {
                   Stay Updated with Industry Insights
                 </h3>
                 <p className="text-[#4a5578] text-sm sm:text-base max-w-xl">
-                  Get weekly tips on web development, SEO, and digital marketing delivered to your inbox. Join 10,000+ subscribers.
+                  Get weekly tips on web development, SEO, and digital marketing
+                  delivered to your inbox. Subscribe to get the latest articles.
                 </p>
               </div>
 
-              <div className="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+              <form
+                onSubmit={subscribe}
+                className="flex flex-col sm:flex-row gap-3 w-full lg:w-auto"
+              >
                 <input
+                  name="email"
+                  required
                   type="email"
                   placeholder="Enter your email"
                   className="px-5 py-3 rounded-full bg-white border border-[#e8edf8] text-sm
@@ -264,17 +408,29 @@ export default function BlogSection({blogPosts}) {
                              transition-all duration-300 min-w-[250px]"
                 />
                 <button
+                  type="submit"
+                  disabled={newsletterBusy}
                   className="px-6 py-3 rounded-full text-white text-sm font-bold
                              transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 whitespace-nowrap"
-                  style={{ background: "linear-gradient(135deg, #1a3fa0, #2952cc)" }}
+                  style={{
+                    background: "linear-gradient(135deg, #1a3fa0, #2952cc)",
+                  }}
                 >
-                  Subscribe Now
+                  {newsletterBusy ? "Subscribing…" : "Subscribe Now"}
                 </button>
-              </div>
+              </form>
             </div>
+            {newsletterMessage && (
+              <p
+                role="status"
+                className="relative mt-4 text-center text-sm text-[#526a8b]"
+              >
+                {newsletterMessage}
+              </p>
+            )}
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
-  )
+  );
 }

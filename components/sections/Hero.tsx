@@ -60,9 +60,9 @@ export function Hero({ slides }) {
 
         {/* Background */}
         <div className="absolute inset-0 bg-grid z-0" />
-        <div className="orb w-[600px] h-[600px] top-[-15%] right-[-10%] z-0" style={{ background: 'rgba(232,160,32,0.12)' }} />
+        <div className="orb w-[600px] h-[600px] top-[-15%] right-[-10%] z-0" style={{ background: 'rgba(232,160,32,0.22)' }} />
         <div className="orb w-[500px] h-[500px] bottom-[-10%] left-[-8%] z-0" style={{ background: 'rgba(26,63,160,0.1)' }} />
-        <div className="orb w-[300px] h-[300px] top-[30%] left-[20%] z-0" style={{ background: 'rgba(41,82,204,0.06)' }} />
+        <div className="orb w-[300px] h-[300px] top-[30%] left-[20%] z-0" style={{ background: 'rgba(41,82,204,0.1)' }} />
 
         <div className="max-w-7xl mx-auto px-4 w-full relative z-10">
           <div className="grid lg:grid-cols-2 gap-6 items-center">

@@ -44,9 +44,11 @@ import {
 import { CTASection } from "@/components/pages/aboutus";
 import TopScorers from "@/components/tesmonials";
 import { techCategories } from "@/data/techData";
-import { technologies } from "@/data/technologies.json";
+import { technologies as originalTechnologies } from "@/data/technologies.json";
+import { usePageContent } from "@/hooks/use-page-content";
 
-export default function TechnologiesPage() {
+export default function TechnologiesPage({ initialTechnologies = originalTechnologies }: { initialTechnologies?: typeof originalTechnologies }) {
+  const { technologies } = usePageContent("technologies", { technologies: initialTechnologies });
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedTech, setSelectedTech] = useState<any>(null);

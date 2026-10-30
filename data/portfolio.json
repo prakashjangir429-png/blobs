@@ -1,0 +1,944 @@
+{
+  "listing": {
+    "eyebrow": "The work behind our expertise",
+    "title": "Ideas transformed into",
+    "highlight": "digital experiences.",
+    "description": "Explore selected work across web, mobile, design, and digital experiences. Find the projects, industries, and technologies relevant to your next idea.",
+    "seoTitle": "Portfolio | Digital Experiences & Case Studies | Digitonix",
+    "seoDescription": "Explore Digitonix projects across web development, mobile apps, design, and digital marketing.",
+    "emptyTitle": "No projects match your search.",
+    "ctaTitle": "Your next project could start here.",
+    "ctaDescription": "Tell us about your goals and explore what we can build together.",
+    "ctaLabel": "Let’s discuss your project"
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": "All Projects",
+      "icon": "Filter"
+    },
+    {
+      "id": "fintech",
+      "label": "FinTech",
+      "icon": "TrendingUp"
+    },
+    {
+      "id": "healthcare",
+      "label": "Healthcare",
+      "icon": "Users"
+    },
+    {
+      "id": "ecommerce",
+      "label": "E-Commerce",
+      "icon": "Globe"
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "icon": "Zap"
+    },
+    {
+      "id": "enterprise",
+      "label": "Enterprise",
+      "icon": "Code2"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "nexbank-digital",
+      "title": "NexBank Digital Transformation",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": true,
+      "category": "fintech",
+      "serviceType": "web",
+      "client": "NexBank Corp",
+      "year": "2023",
+      "duration": "8 Months",
+      "teamSize": "6 Experts",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "NexBank Digital Transformation",
+      "shortDesc": "A secure, high-performance banking portal serving 2M+ users with 99.99% uptime.",
+      "overview": "Complete digital transformation of a traditional banking system to a modern, cloud-native architecture.",
+      "tags": [
+        "React",
+        "Node.js",
+        "AWS",
+        "Security"
+      ],
+      "challenge": "NexBank needed to modernize their legacy banking portal to support 2M+ concurrent users while maintaining strict security compliance (SOC2, GDPR). The old system suffered from slow load times and poor mobile experience.",
+      "solution": "We architected a microservices-based solution using React for the frontend and Node.js for the backend, deployed on AWS with auto-scaling. We implemented biometric authentication and real-time fraud detection algorithms.",
+      "results": {
+        "enabled": true,
+        "title": "The outcome",
+        "items": [
+          {
+            "metric": "40%",
+            "label": "Faster Load Time"
+          },
+          {
+            "metric": "25%",
+            "label": "Increase in User Adoption"
+          },
+          {
+            "metric": "99.99%",
+            "label": "Uptime Achieved"
+          },
+          {
+            "metric": "$2M",
+            "label": "Cost Savings/year"
+          }
+        ]
+      },
+      "gallery": {
+        "enabled": true,
+        "title": "A closer look at the experience",
+        "images": [
+          {
+            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+            "alt": "NexBank Digital Transformation — project view 1"
+          },
+          {
+            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+            "alt": "NexBank Digital Transformation — project view 2"
+          },
+          {
+            "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+            "alt": "NexBank Digital Transformation — project view 3"
+          },
+          {
+            "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+            "alt": "NexBank Digital Transformation — project view 4"
+          }
+        ]
+      },
+      "techStack": [
+        "React",
+        "Next.js",
+        "Node.js",
+        "AWS Lambda",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Kubernetes"
+      ],
+      "services": [
+        "UI/UX Design",
+        "Full-Stack Dev",
+        "Cloud Migration",
+        "Security Audit"
+      ],
+      "process": {
+        "enabled": true,
+        "title": "From the brief to the experience",
+        "steps": [
+          {
+            "title": "Understand",
+            "description": "Align the project brief, audience, requirements, and priorities."
+          },
+          {
+            "title": "Design",
+            "description": "Shape the key journeys and visual approach around the brief."
+          },
+          {
+            "title": "Build & review",
+            "description": "Develop the solution and review the important experiences."
+          },
+          {
+            "title": "Launch & evolve",
+            "description": "Prepare the release, handover, and next priorities."
+          }
+        ]
+      },
+      "testimonial": {
+        "enabled": false,
+        "text": "Digitonix transformed our digital presence. Their team's expertise in fintech security and scalability is unmatched. The new platform has exceeded all our expectations.",
+        "author": "John Doe",
+        "role": "CTO, NexBank"
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Contact Now",
+        "description": "Please provide your project information",
+        "service": "A project like NexBank Digital Transformation"
+      },
+      "seo": {
+        "title": "NexBank Digital Transformation Case Study | FinTech Solutions | Digitonix",
+        "description": "How Digitonix helped NexBank modernize their banking portal serving 2M+ users. 40% faster load times, 99.99% uptime, $2M annual savings. Read the full case study.",
+        "keywords": [
+          "NexBank",
+          "digital transformation",
+          "fintech case study",
+          "banking portal",
+          "microservices",
+          "React",
+          "Node.js",
+          "AWS",
+          "financial technology"
+        ]
+      },
+      "related": {
+        "enabled": true,
+        "title": "More ideas. More possibilities.",
+        "slugs": [
+          "healthplus-app",
+          "stylehub-ecommerce",
+          "learnify-lms"
+        ]
+      }
+    },
+    {
+      "slug": "healthplus-app",
+      "title": "HealthPlus Telemedicine App",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": true,
+      "category": "healthcare",
+      "serviceType": "app",
+      "client": "HealthPlus Inc",
+      "year": "2024",
+      "duration": "6 Months",
+      "teamSize": "4 Experts",
+      "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "HealthPlus Telemedicine App",
+      "shortDesc": "Cross-platform telemedicine app connecting patients with doctors instantly.",
+      "overview": "HIPAA-compliant telemedicine platform enabling remote consultations with video calling and prescription management.",
+      "tags": [
+        "Flutter",
+        "Firebase",
+        "WebRTC",
+        "HIPAA"
+      ],
+      "challenge": "Create a HIPAA-compliant telemedicine app allowing patients to consult doctors via video, manage prescriptions, and view lab results securely on both iOS and Android.",
+      "solution": "Developed a cross-platform app using Flutter for consistent UI/UX. Integrated WebRTC for low-latency video calls and Firebase for secure data synchronization. Implemented end-to-end encryption for all medical records.",
+      "results": {
+        "enabled": true,
+        "title": "The outcome",
+        "items": [
+          {
+            "metric": "500k+",
+            "label": "Downloads"
+          },
+          {
+            "metric": "4.9",
+            "label": "App Store Rating"
+          },
+          {
+            "metric": "60%",
+            "label": "Reduced Wait Time"
+          },
+          {
+            "metric": "100%",
+            "label": "HIPAA Compliant"
+          }
+        ]
+      },
+      "gallery": {
+        "enabled": true,
+        "title": "A closer look at the experience",
+        "images": [
+          {
+            "image": "https://images.unsplash.com/photo-1576091160550-217358c7e618?auto=format&fit=crop&w=800&q=80",
+            "alt": "HealthPlus Telemedicine App — project view 1"
+          },
+          {
+            "image": "https://images.unsplash.com/photo-1516574187841-693083f69802?auto=format&fit=crop&w=800&q=80",
+            "alt": "HealthPlus Telemedicine App — project view 2"
+          },
+          {
+            "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80",
+            "alt": "HealthPlus Telemedicine App — project view 3"
+          }
+        ]
+      },
+      "techStack": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "WebRTC",
+        "Node.js",
+        "MongoDB"
+      ],
+      "services": [
+        "Mobile App Dev",
+        "Backend API",
+        "UI/UX Design",
+        "QA Testing"
+      ],
+      "process": {
+        "enabled": true,
+        "title": "From the brief to the experience",
+        "steps": [
+          {
+            "title": "Understand",
+            "description": "Align the project brief, audience, requirements, and priorities."
+          },
+          {
+            "title": "Design",
+            "description": "Shape the key journeys and visual approach around the brief."
+          },
+          {
+            "title": "Build & review",
+            "description": "Develop the solution and review the important experiences."
+          },
+          {
+            "title": "Launch & evolve",
+            "description": "Prepare the release, handover, and next priorities."
+          }
+        ]
+      },
+      "testimonial": {
+        "enabled": false,
+        "text": "The app has revolutionized how we connect with patients. The development process was smooth and professional. Our patients love the seamless experience.",
+        "author": "Dr. Sarah Smith",
+        "role": "Director, HealthPlus"
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Contact Now",
+        "description": "Please provide your project information",
+        "service": "A project like HealthPlus Telemedicine App"
+      },
+      "seo": {
+        "title": "HealthPlus Telemedicine App Case Study | Healthcare App Development | Digitonix",
+        "description": "500k+ downloads, 4.9 rating. HIPAA-compliant telemedicine app built with Flutter. See how Digitonix reduced patient wait times by 60% for HealthPlus.",
+        "keywords": [
+          "telemedicine app",
+          "healthcare app",
+          "HIPAA compliant",
+          "Flutter app",
+          "WebRTC",
+          "medical app",
+          "HealthPlus",
+          "mobile health"
+        ]
+      },
+      "related": {
+        "enabled": true,
+        "title": "More ideas. More possibilities.",
+        "slugs": [
+          "nexbank-digital",
+          "stylehub-ecommerce",
+          "learnify-lms"
+        ]
+      }
+    },
+    {
+      "slug": "stylehub-ecommerce",
+      "title": "StyleHub Fashion Marketplace",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": false,
+      "category": "ecommerce",
+      "serviceType": "web",
+      "client": "ShopWave Retail",
+      "year": "2023",
+      "duration": "",
+      "teamSize": "",
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "StyleHub Fashion Marketplace",
+      "shortDesc": "Headless e-commerce solution with AI-driven product recommendations.",
+      "overview": "Modern headless e-commerce platform with AI-powered personalization and real-time inventory management.",
+      "tags": [
+        "Next.js",
+        "Shopify Headless",
+        "Algolia",
+        "Stripe"
+      ],
+      "challenge": "Improve conversion rates and user experience for a growing fashion marketplace.",
+      "solution": "Implemented headless Shopify with Next.js frontend and Algolia for instant search.",
+      "results": {
+        "enabled": true,
+        "title": "The outcome",
+        "items": [
+          {
+            "metric": "+150%",
+            "label": "Conversion Rate"
+          },
+          {
+            "metric": "",
+            "label": "$2M GMV in Q1"
+          },
+          {
+            "metric": "",
+            "label": "Sub-second Search"
+          }
+        ]
+      },
+      "gallery": {
+        "enabled": true,
+        "title": "A closer look at the experience",
+        "images": [
+          {
+            "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80",
+            "alt": "StyleHub Fashion Marketplace — project view 1"
+          }
+        ]
+      },
+      "techStack": [
+        "Next.js",
+        "Shopify",
+        "Algolia",
+        "Stripe",
+        "Tailwind CSS"
+      ],
+      "services": [
+        "Next.js",
+        "Shopify Headless",
+        "Algolia",
+        "Stripe"
+      ],
+      "process": {
+        "enabled": true,
+        "title": "From the brief to the experience",
+        "steps": [
+          {
+            "title": "Understand",
+            "description": "Align the project brief, audience, requirements, and priorities."
+          },
+          {
+            "title": "Design",
+            "description": "Shape the key journeys and visual approach around the brief."
+          },
+          {
+            "title": "Build & review",
+            "description": "Develop the solution and review the important experiences."
+          },
+          {
+            "title": "Launch & evolve",
+            "description": "Prepare the release, handover, and next priorities."
+          }
+        ]
+      },
+      "testimonial": {
+        "enabled": false,
+        "text": "Our conversion rates doubled within the first month. The performance is incredible.",
+        "author": "Amit Patel",
+        "role": "Founder, ShopWave Retail"
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Contact Now",
+        "description": "Please provide your project information",
+        "service": "A project like StyleHub Fashion Marketplace"
+      },
+      "seo": {
+        "title": "StyleHub Fashion Marketplace | Portfolio | Digitonix",
+        "description": "Headless e-commerce solution with AI-driven product recommendations.",
+        "keywords": [
+          "Next.js",
+          "Shopify Headless",
+          "Algolia",
+          "Stripe"
+        ]
+      },
+      "related": {
+        "enabled": true,
+        "title": "More ideas. More possibilities.",
+        "slugs": [
+          "nexbank-digital",
+          "healthplus-app",
+          "learnify-lms"
+        ]
+      }
+    },
+    {
+      "slug": "learnify-lms",
+      "title": "Learnify LMS Platform",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": false,
+      "category": "education",
+      "serviceType": "web",
+      "client": "EduTech Global",
+      "year": "2022",
+      "duration": "",
+      "teamSize": "",
+      "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Learnify LMS Platform",
+      "shortDesc": "Scalable Learning Management System for global universities.",
+      "overview": "Enterprise-grade LMS supporting 1M+ concurrent users with real-time collaboration features.",
+      "tags": [
+        "Vue.js",
+        "Python",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "challenge": "Build a scalable platform capable of handling millions of concurrent users during peak hours.",
+      "solution": "Microservices architecture with Vue.js frontend and Python/FastAPI backend.",
+      "results": {
+        "enabled": true,
+        "title": "The outcome",
+        "items": [
+          {
+            "metric": "50+",
+            "label": "Universities"
+          },
+          {
+            "metric": "1M+",
+            "label": "Students"
+          },
+          {
+            "metric": "99.9%",
+            "label": "Availability"
+          }
+        ]
+      },
+      "gallery": {
+        "enabled": true,
+        "title": "A closer look at the experience",
+        "images": [
+          {
+            "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1200&q=80",
+            "alt": "Learnify LMS Platform — project view 1"
+          }
+        ]
+      },
+      "techStack": [
+        "Vue.js",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker",
+        "Redis"
+      ],
+      "services": [
+        "Vue.js",
+        "Python",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "process": {
+        "enabled": true,
+        "title": "From the brief to the experience",
+        "steps": [
+          {
+            "title": "Understand",
+            "description": "Align the project brief, audience, requirements, and priorities."
+          },
+          {
+            "title": "Design",
+            "description": "Shape the key journeys and visual approach around the brief."
+          },
+          {
+            "title": "Build & review",
+            "description": "Develop the solution and review the important experiences."
+          },
+          {
+            "title": "Launch & evolve",
+            "description": "Prepare the release, handover, and next priorities."
+          }
+        ]
+      },
+      "testimonial": {
+        "enabled": false,
+        "text": "The platform handled our peak load effortlessly. A truly enterprise-grade solution.",
+        "author": "Prof. Michael Chen",
+        "role": "Director, EduTech Global"
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Contact Now",
+        "description": "Please provide your project information",
+        "service": "A project like Learnify LMS Platform"
+      },
+      "seo": {
+        "title": "Learnify LMS Platform | Portfolio | Digitonix",
+        "description": "Scalable Learning Management System for global universities.",
+        "keywords": [
+          "Vue.js",
+          "Python",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "related": {
+        "enabled": true,
+        "title": "More ideas. More possibilities.",
+        "slugs": [
+          "nexbank-digital",
+          "healthplus-app",
+          "stylehub-ecommerce"
+        ]
+      }
+    },
+    {
+      "slug": "greenearth-campaign",
+      "title": "GreenEarth Awareness Campaign",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": false,
+      "category": "enterprise",
+      "serviceType": "marketing",
+      "client": "GreenEarth Org",
+      "year": "2024",
+      "duration": "",
+      "teamSize": "",
+      "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "GreenEarth Awareness Campaign",
+      "shortDesc": "Global digital marketing campaign driving environmental awareness.",
+      "overview": "Multi-channel digital marketing campaign reaching 10M+ people across 15 countries.",
+      "tags": [
+        "SEO",
+        "PPC",
+        "Content",
+        "Social Media"
+      ],
+      "challenge": "Create a viral campaign to raise awareness about environmental conservation.",
+      "solution": "Integrated SEO, PPC, content marketing, and social media strategy with influencer partnerships.",
+      "results": {
+        "enabled": true,
+        "title": "The outcome",
+        "items": [
+          {
+            "metric": "10M+",
+            "label": "Impressions"
+          },
+          {
+            "metric": "+300%",
+            "label": "Traffic"
+          },
+          {
+            "metric": "",
+            "label": "Viral Social Reach"
+          }
+        ]
+      },
+      "gallery": {
+        "enabled": true,
+        "title": "A closer look at the experience",
+        "images": [
+          {
+            "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
+            "alt": "GreenEarth Awareness Campaign — project view 1"
+          }
+        ]
+      },
+      "techStack": [
+        "Google Ads",
+        "Meta Ads",
+        "SEO",
+        "Content Strategy",
+        "Analytics"
+      ],
+      "services": [
+        "SEO",
+        "PPC",
+        "Content",
+        "Social Media"
+      ],
+      "process": {
+        "enabled": true,
+        "title": "From the brief to the experience",
+        "steps": [
+          {
+            "title": "Understand",
+            "description": "Align the project brief, audience, requirements, and priorities."
+          },
+          {
+            "title": "Design",
+            "description": "Shape the key journeys and visual approach around the brief."
+          },
+          {
+            "title": "Build & review",
+            "description": "Develop the solution and review the important experiences."
+          },
+          {
+            "title": "Launch & evolve",
+            "description": "Prepare the release, handover, and next priorities."
+          }
+        ]
+      },
+      "testimonial": {
+        "enabled": false,
+        "text": "The campaign exceeded all our expectations. We reached millions organically.",
+        "author": "Sarah Johnson",
+        "role": "Marketing Director, GreenEarth Org"
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Contact Now",
+        "description": "Please provide your project information",
+        "service": "A project like GreenEarth Awareness Campaign"
+      },
+      "seo": {
+        "title": "GreenEarth Awareness Campaign | Portfolio | Digitonix",
+        "description": "Global digital marketing campaign driving environmental awareness.",
+        "keywords": [
+          "SEO",
+          "PPC",
+          "Content",
+          "Social Media"
+        ]
+      },
+      "related": {
+        "enabled": true,
+        "title": "More ideas. More possibilities.",
+        "slugs": [
+          "nexbank-digital",
+          "healthplus-app",
+          "stylehub-ecommerce"
+        ]
+      }
+    },
+    {
+      "slug": "apex-corp-redesign",
+      "title": "Apex Corp Brand Redesign",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": false,
+      "category": "enterprise",
+      "serviceType": "design",
+      "client": "Apex Corp",
+      "year": "2023",
+      "duration": "",
+      "teamSize": "",
+      "image": "https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Apex Corp Brand Redesign",
+      "shortDesc": "Complete visual identity overhaul for a Fortune 500 company.",
+      "overview": "Comprehensive rebranding including logo, design system, website, and marketing collateral.",
+      "tags": [
+        "Branding",
+        "UI/UX",
+        "Figma",
+        "Strategy"
+      ],
+      "challenge": "Modernize a dated brand identity while maintaining brand recognition.",
+      "solution": "Created a comprehensive design system with modern aesthetics and consistent branding.",
+      "results": {
+        "enabled": true,
+        "title": "The outcome",
+        "items": [
+          {
+            "metric": "",
+            "label": "Brand Value +40%"
+          },
+          {
+            "metric": "",
+            "label": "Consistent Global Identity"
+          },
+          {
+            "metric": "",
+            "label": "Award Winning"
+          }
+        ]
+      },
+      "gallery": {
+        "enabled": true,
+        "title": "A closer look at the experience",
+        "images": [
+          {
+            "image": "https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=1200&q=80",
+            "alt": "Apex Corp Brand Redesign — project view 1"
+          }
+        ]
+      },
+      "techStack": [
+        "Figma",
+        "Adobe Suite",
+        "Design Systems",
+        "Brand Strategy"
+      ],
+      "services": [
+        "Branding",
+        "UI/UX",
+        "Figma",
+        "Strategy"
+      ],
+      "process": {
+        "enabled": true,
+        "title": "From the brief to the experience",
+        "steps": [
+          {
+            "title": "Understand",
+            "description": "Align the project brief, audience, requirements, and priorities."
+          },
+          {
+            "title": "Design",
+            "description": "Shape the key journeys and visual approach around the brief."
+          },
+          {
+            "title": "Build & review",
+            "description": "Develop the solution and review the important experiences."
+          },
+          {
+            "title": "Launch & evolve",
+            "description": "Prepare the release, handover, and next priorities."
+          }
+        ]
+      },
+      "testimonial": {
+        "enabled": false,
+        "text": "The rebranding transformed our market perception. We've won multiple design awards.",
+        "author": "James Wilson",
+        "role": "VP Marketing, Apex Corp"
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Contact Now",
+        "description": "Please provide your project information",
+        "service": "A project like Apex Corp Brand Redesign"
+      },
+      "seo": {
+        "title": "Apex Corp Brand Redesign | Portfolio | Digitonix",
+        "description": "Complete visual identity overhaul for a Fortune 500 company.",
+        "keywords": [
+          "Branding",
+          "UI/UX",
+          "Figma",
+          "Strategy"
+        ]
+      },
+      "related": {
+        "enabled": true,
+        "title": "More ideas. More possibilities.",
+        "slugs": [
+          "nexbank-digital",
+          "healthplus-app",
+          "stylehub-ecommerce"
+        ]
+      }
+    },
+    {
+      "slug": "shopwave-ecommerce",
+      "title": "ShopWave E-Commerce Platform",
+      "enabled": true,
+      "showInMenu": true,
+      "featured": false,
+      "category": "ecommerce",
+      "serviceType": "web",
+      "client": "ShopWave Retail",
+      "year": "2023",
+      "duration": "7 Months",
+      "teamSize": "5 Experts",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "ShopWave E-Commerce Platform",
+      "shortDesc": "ShopWave needed a scalable e-commerce platform to handle 1M+ monthly visitors with personalized shopping experiences and real-time inventory management.",
+      "overview": "Built a headless commerce solution using Next.js for the frontend and Shopify Plus as the backend. Implemented AI-powered product recommendations and dynamic pricing engine.",
+      "tags": [
+        "Next.js",
+        "Shopify Plus",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "AWS"
+      ],
+      "challenge": "ShopWave needed a scalable e-commerce platform to handle 1M+ monthly visitors with personalized shopping experiences and real-time inventory management.",
+      "solution": "Built a headless commerce solution using Next.js for the frontend and Shopify Plus as the backend. Implemented AI-powered product recommendations and dynamic pricing engine.",
+      "results": {
+        "enabled": true,
+        "title": "The outcome",
+        "items": [
+          {
+            "metric": "150%",
+            "label": "Revenue Growth"
+          },
+          {
+            "metric": "45%",
+            "label": "Conversion Rate Increase"
+          },
+          {
+            "metric": "2x",
+            "label": "Average Order Value"
+          },
+          {
+            "metric": "99.98%",
+            "label": "Uptime"
+          }
+        ]
+      },
+      "gallery": {
+        "enabled": true,
+        "title": "A closer look at the experience",
+        "images": [
+          {
+            "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
+            "alt": "ShopWave E-Commerce Platform — project view 1"
+          },
+          {
+            "image": "https://images.unsplash.com/photo-1556742031-c6961e8560b0?auto=format&fit=crop&w=800&q=80",
+            "alt": "ShopWave E-Commerce Platform — project view 2"
+          }
+        ]
+      },
+      "techStack": [
+        "Next.js",
+        "Shopify Plus",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "AWS"
+      ],
+      "services": [
+        "E-Commerce Dev",
+        "UI/UX Design",
+        "Payment Integration",
+        "SEO"
+      ],
+      "process": {
+        "enabled": true,
+        "title": "From the brief to the experience",
+        "steps": [
+          {
+            "title": "Understand",
+            "description": "Align the project brief, audience, requirements, and priorities."
+          },
+          {
+            "title": "Design",
+            "description": "Shape the key journeys and visual approach around the brief."
+          },
+          {
+            "title": "Build & review",
+            "description": "Develop the solution and review the important experiences."
+          },
+          {
+            "title": "Launch & evolve",
+            "description": "Prepare the release, handover, and next priorities."
+          }
+        ]
+      },
+      "testimonial": {
+        "enabled": false,
+        "text": "Our sales have skyrocketed since launching the new platform. The team understood our vision perfectly and delivered beyond expectations.",
+        "author": "Michael Chen",
+        "role": "CEO, ShopWave"
+      },
+      "consultation": {
+        "enabled": true,
+        "badge": "Free Consultation",
+        "title": "Contact Now",
+        "description": "Please provide your project information",
+        "service": "A project like ShopWave E-Commerce Platform"
+      },
+      "seo": {
+        "title": "ShopWave E-Commerce Case Study | 150% Revenue Growth | Digitonix",
+        "description": "How Digitonix helped ShopWave achieve 150% revenue growth with a headless commerce solution. 45% conversion increase, 2x order value. Read more.",
+        "keywords": [
+          "ecommerce platform",
+          "headless commerce",
+          "Shopify Plus",
+          "Next.js",
+          "revenue growth",
+          "ShopWave",
+          "online retail",
+          "conversion optimization"
+        ]
+      },
+      "related": {
+        "enabled": true,
+        "title": "More ideas. More possibilities.",
+        "slugs": [
+          "nexbank-digital",
+          "healthplus-app",
+          "stylehub-ecommerce"
+        ]
+      }
+    }
+  ]
+}

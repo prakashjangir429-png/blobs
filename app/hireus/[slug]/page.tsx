@@ -1,5 +1,7 @@
 // app/hire/[slug]/page.tsx (Server Component)
-import hireDevelopersData from "@/data/hireus.json";
+import HireEnquirySection from "@/components/HireEnquirySection";
+import { pageContent } from "@/lib/server/content";
+export const dynamic = "force-dynamic";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -55,6 +57,7 @@ import { TechHeroSection } from "@/components/pages/techno";
 export async function generateMetadata({ params }: { params: { slug: string } }) {
 
     const { slug } = await params
+    const hireDevelopersData = await pageContent("hireus");
 
     const dev = hireDevelopersData.developers.find((d) => d.slug == slug);
 
@@ -82,6 +85,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 
 export default async function HireDeveloperPage({ params }: { params: { slug: string } }) {
     const { slug } = await params
+    const hireDevelopersData = await pageContent("hireus");
     const dev = hireDevelopersData.developers.find((d) => d.slug == slug);
 
     if (!dev) {
@@ -91,6 +95,7 @@ export default async function HireDeveloperPage({ params }: { params: { slug: st
     return (
         <div className="min-h-screen bg-white overflow-x-hidden">
             <TechHeroSection type={"hireus"} tech={dev} />
+            <HireEnquirySection technology={dev.technology} />
             <OverviewSection dev={dev} />
             <WhyHireSection dev={dev} />
             <SkillsSection dev={dev} />
@@ -99,7 +104,7 @@ export default async function HireDeveloperPage({ params }: { params: { slug: st
             <CaseStudiesSection dev={dev} />
             <FAQSection dev={dev} />
             <RelatedTechnologiesSection dev={dev} />
-            <EnquirySection dev={dev} />
+
         </div>
     );
 }

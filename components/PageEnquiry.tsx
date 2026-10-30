@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation'
 import LeadForm from './LeadForm'
 
 const copy: Record<string, [string, string]> = {
+  packages: ['Let’s find the right starting package', 'Share your goals and requirements. We’ll help you choose a package and confirm the right scope for your project.'],
   services: ['Let’s find the right solution for your business', 'Share your goals and our specialists will recommend the services that fit your next stage of growth.'],
   portfolio: ['Have a project like this in mind?', 'Tell us what you want to build. We will help turn your inspiration into a practical plan.'],
   technologies: ['Build with the right technology partner', 'Get guidance on your stack, architecture, and development roadmap from our engineering team.'],
@@ -17,7 +18,7 @@ export default function PageEnquiry() {
   const pathname = usePathname()
   const parts = pathname.split('/').filter(Boolean)
   // These routes already render their own functional form.
-  if (!parts.length || parts[0] === 'contact' || (parts[0] === 'hireus' && parts.length > 1) || (parts[0] === 'careers' && parts.length > 1) || !copy[parts[0]]) return null
+  if (!parts.length || parts[0] === 'contact' || parts[0] === 'hireus' || ((parts[0] === 'portfolio' || parts[0] === 'packages') && parts.length > 1) || (parts[0] === 'careers' && parts.length > 1) || !copy[parts[0]]) return null
   const [title, description] = copy[parts[0]]
   const topic = parts[1]?.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ') || ''
   return <section id="page-enquiry" className="border-t border-slate-200 bg-[#f8f9fc] px-5 py-20"><div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2">

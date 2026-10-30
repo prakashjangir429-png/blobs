@@ -1,7 +1,8 @@
 import React from "react";
 import { useKeenSlider } from "keen-slider/react";
 import "keen-slider/keen-slider.min.css";
-import technologiesData from "@/data/technologies.json";
+import originalTechnologies from "@/data/technologies.json";
+import { usePageContent } from "@/hooks/use-page-content";
 import Link from "next/link";
 
 
@@ -47,6 +48,7 @@ const continuous = (slider: any) => {
 };
 
 export default function TechStackSlider() {
+  const technologiesData = usePageContent("technologies", originalTechnologies);
   const [sliderRef] = useKeenSlider(
     {
       loop: true,
@@ -80,7 +82,7 @@ export default function TechStackSlider() {
         {technologiesData?.technologies.map((tech, i) => (
           <Link
             key={i}
-            href={`technologies/${tech?.slug}`}
+            href={`/technologies/${tech?.slug}`}
             className="keen-slider__slide !w-[180px] px-12 flex items-center justify-center"
           >
             <div className="flex flex-col items-center gap-3">

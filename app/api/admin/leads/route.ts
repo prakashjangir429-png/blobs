@@ -18,7 +18,12 @@ export async function GET(request: NextRequest) {
     const kind = params.get('kind') || ''
     const source = (params.get('source') || '').slice(0, 500)
     const query = (params.get('q') || '').trim().slice(0, 100)
-    const filter: Filter<Document> = {}
+    const sort = params.get('sort') || 'latest'
+    const range = params.get('range') || 'all'
+    if (!['latest', 'oldest', 'name'].includes(sort)) throw new HttpError(400, 'Invalid sort order.')
+    if (!['all', '24h', '7', '30'].includes(range)) throw new HttpError(400, 'Invalid date range.')
+    const scope: Filter<Document> = range === 'all' ? {} : { createdAt: { $gte: new Date(Date.now() - (range === '24h' ? 1 : Number(range)) * 86400000) } }
+    const filter: Filter<Document> = { ...scope }
     if (status) {
       if (!leadStatuses.includes(status as typeof leadStatuses[number])) throw new HttpError(400, 'Invalid status.')
       filter.status = status
@@ -34,9 +39,9 @@ export async function GET(request: NextRequest) {
     }
     const leads = (await database()).collection('leads')
     const [items, total, counts, sources] = await Promise.all([
-      leads.find(filter).sort({ createdAt: -1, _id: -1 }).skip((page - 1) * pageSize).limit(pageSize).toArray(),
+      leads.find(filter).sort(sort === 'name' ? { name: 1, _id: 1 } : sort === 'oldest' ? { createdAt: 1, _id: 1 } : { createdAt: -1, _id: -1 }).skip((page - 1) * pageSize).limit(pageSize).toArray(),
       leads.countDocuments(filter),
-      leads.aggregate([{ $group: { _id: '$status', count: { $sum: 1 } } }]).toArray(),
+      leads.aggregate([{ $match: scope }, { $group: { _id: '$status', count: { $sum: 1 } } }]).toArray(),
       leads.distinct('sourceRoute'),
     ])
     return NextResponse.json({ items, total, page, pageSize, counts, sources: sources.sort() }, { headers: { 'Cache-Control': 'no-store' } })

@@ -134,9 +134,10 @@ export function Footer() {
               <Link href="/" className="inline-block mb-2">
                 <Image
                   src="/log.png"
+                  style={{ height: "auto" }}
                   alt="Company Logo"
                   width={160}
-                  height={64}
+                  height={62}
                   className="rounded-xl object-contain"
                 />
               </Link>
@@ -162,7 +163,7 @@ export function Footer() {
               {/* Social Links */}
               <div className="flex gap-2">
                 {socialLinks.map((social, idx) => (
-                  <a
+                  <motion.a
                     key={idx}
                     href={social.href}
                     whileHover={{ y: -3 }}
@@ -170,7 +171,7 @@ export function Footer() {
                     aria-label={social.label}
                   >
                     {social.icon}
-                  </a>
+                  </motion.a>
                 ))}
               </div>
             </div>
@@ -328,7 +329,7 @@ export function Footer() {
       {/* Scroll to Top Button */}
       <AnimatePresence>
         {showScrollTop && (
-          <button
+          <motion.button
             initial={{ opacity: 0, scale: 0.8, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.8, y: 20 }}
@@ -337,7 +338,7 @@ export function Footer() {
             aria-label="Scroll to top"
           >
             <ArrowUp className="h-5 w-5 group-hover:-translate-y-0.5 transition-transform" />
-          </button>
+          </motion.button>
         )}
       </AnimatePresence>
     </>

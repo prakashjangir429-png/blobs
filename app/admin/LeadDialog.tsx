@@ -1,0 +1,15 @@
+'use client'
+
+import { useEffect } from 'react'
+import { leadStatuses, type Lead } from '@/lib/leads'
+const control = 'rounded-xl border border-[#e2e9f3] bg-white px-3 py-2.5 text-sm text-[#64748b] outline-none focus:border-rose-300 focus:ring-2 focus:ring-rose-50'
+
+export default function LeadDialog({ lead, status, setStatus, notes, setNotes, saving, error, onSave, onClose }: { lead: Lead; status: Lead['status']; setStatus: (value: Lead['status']) => void; notes: string; setNotes: (value: string) => void; saving: boolean; error: string; onSave: (event: React.FormEvent) => void; onClose: () => void }) {
+  useEffect(() => {
+    const previous = document.activeElement as HTMLElement | null
+    const dialog = document.getElementById('lead-dialog') as HTMLDialogElement
+    dialog.showModal()
+    return () => { dialog.close(); previous?.focus() }
+  }, [])
+  return <dialog id="lead-dialog" onCancel={event => { event.preventDefault(); if (!saving) onClose() }} aria-labelledby="lead-dialog-title" className="m-auto max-h-[90vh] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-3xl bg-white p-7 text-slate-900 shadow-2xl backdrop:bg-slate-950/50"><div className="flex items-center justify-between"><h2 id="lead-dialog-title" className="text-2xl font-bold">{lead.name || 'Newsletter subscriber'}</h2><button disabled={saving} onClick={onClose} className={control}>Close</button></div><p className="mt-2 text-sm text-[#78879d]">Lead ID: {lead._id}</p><dl className="my-6 grid gap-4 sm:grid-cols-2">{[['Email', lead.email], ['Phone', lead.phone], ['Company', lead.company], ['City', lead.city || ''], ['Service', lead.service], ['Technology', lead.technology], ['Budget', lead.budget], ['Timeline', lead.timeline], ['Project type', lead.projectType], ['Subject', lead.subject], ['Source route', lead.sourceRoute], ['Page title', lead.sourceTitle], ['Type', lead.kind]].map(([label, value]) => value && <div key={label}><dt className="text-xs font-bold uppercase text-[#78879d]">{label}</dt><dd className="mt-1 break-words whitespace-pre-wrap text-sm">{value}</dd></div>)}</dl><h3 className="text-sm font-bold text-[#78879d]">MESSAGE</h3><p className="mt-2 whitespace-pre-wrap break-words rounded-xl bg-slate-50 p-4 text-sm">{lead.message || 'No message provided.'}</p><form onSubmit={onSave} className="mt-6 space-y-4"><label className="block text-sm font-semibold">Status<select aria-label="Status" value={status} onChange={event => setStatus(event.target.value as Lead['status'])} className={`${control} mt-2 block w-full`}>{leadStatuses.map(value => <option key={value}>{value}</option>)}</select></label><label className="block text-sm font-semibold">Internal notes<textarea aria-label="Internal notes" value={notes} onChange={event => setNotes(event.target.value)} maxLength={5000} rows={4} className={`${control} mt-2 block w-full`} placeholder="Follow-up details, next steps…" /></label>{error && <p role="alert" className="text-sm text-red-700">{error}</p>}<button disabled={saving} className="w-full rounded-xl bg-blue-900 py-3 font-semibold text-white disabled:opacity-50">{saving ? 'Saving…' : 'Save changes'}</button></form></dialog>
+}
