@@ -4,6 +4,7 @@ import { usePageContent } from "@/hooks/use-page-content";
 import originalHireData from "@/data/hireus.json";
 import { hireRoles } from "@/data/hire-navigation";
 import LeadForm from "@/components/LeadForm";
+import homepageCopy from "@/data/homepage-copy.json";
 import { motion, useInView } from "framer-motion";
 import { useRef, useEffect, useState } from "react";
 import { ArrowUpRight, CheckCircle2, Award, Users, Briefcase, Clock, ArrowRight } from "lucide-react";
@@ -255,16 +256,15 @@ const TrueValueSection = () => {
             {/* Left */}
             <div>
               <div {...fadeUp(0)} className="tvs-tag mb-5 w-fit">
-                Leading IT Solutions Company
+                {homepageCopy.about.heading}
               </div>
 
               <h2
                 {...fadeUp(0.1)}
                 className="text-3xl sm:text-[2.4rem] font-semibold text-[#0f2a6b] leading-tight mb-5"
               >
-                Your Trusted
-                <span className="tvs-gold"> Technology Partner </span>
-                For Business Growth
+                Make the next version
+                <span className="tvs-gold"> easier to run</span>
               </h2>
 
               <div {...fadeUp(0.15)} className="gold-divider" />
@@ -283,15 +283,11 @@ const TrueValueSection = () => {
             {/* Right */}
             <div {...fadeUp(0.15)}>
               <p className="text-[#4a5578] text-base sm:text-lg leading-relaxed font-light mb-6">
-                Digitonix is a leading <strong>Web Development, Mobile App Development,
-                  Software Development, and Digital Marketing Company in Jaipur</strong>.
-                We help startups, SMEs, and enterprises build scalable digital products,
-                improve online visibility, and accelerate business growth through modern
-                technology solutions.
+                {homepageCopy.about.paragraphs[0]}
               </p>
               <a href="/about" className="inline-flex items-center gap-2 text-sm font-semibold"
                 style={{ color: '#1a3fa0', letterSpacing: '0.02em' }}>
-                Learn more about us
+                Meet Digitonix
                 <span className="w-7 h-7 rounded-full flex items-center justify-center"
                   style={{ background: 'rgba(26,63,160,0.1)' }}>
                   <ArrowUpRight size={14} />
@@ -364,12 +360,7 @@ const TrueValueSection = () => {
             className="max-w-5xl mx-auto text-center mt-12"
           >
             <p className="text-gray-700 text-lg leading-relaxed font-light">
-              As a trusted IT company in India, Digitonix specializes in
-              Web Development, Mobile App Development, Software Development,
-              UI/UX Design, Cloud Solutions, AI Development, and Digital
-              Marketing Services. Our team delivers innovative solutions that
-              help businesses improve efficiency, increase revenue, and build
-              a strong digital presence.
+              {homepageCopy.about.paragraphs[1]}
             </p>
           </div>
           <StatsSection />
@@ -400,73 +391,65 @@ const services = [
   {
     id: 1, slug: "web-development",
     icon: <Code2 size={20} />,
-    title: "Web Development",
-    shortDescription:
-      "Custom Next.js & React websites built for speed, SEO rankings, and measurable conversions.",
-    features: ["Next.js / React / Node.js", "Core Web Vitals Optimised", "SEO-Ready Architecture"],
-    tag: "Most Popular",
+    title: homepageCopy.services.cards[0].title,
+    shortDescription: homepageCopy.services.cards[0].description,
+    features: ["Next.js and React", "Content editing", "Forms and integrations"],
+    tag: null,
   },
   {
     id: 2, slug: "mobile-app-development",
     icon: <Smartphone size={20} />,
-    title: "Mobile App Development",
-    shortDescription:
-      "iOS & Android apps crafted with Flutter and React Native — loved by users, rated 4.8+.",
-    features: ["Flutter & React Native", "App Store / Play Store", "Offline-First Design"],
+    title: homepageCopy.services.cards[1].title,
+    shortDescription: homepageCopy.services.cards[1].description,
+    features: ["Flutter and React Native", "iOS and Android", "Store release support"],
     tag: null,
   },
   {
     id: 3, slug: "digital-marketing",
     icon: <Megaphone size={20} />,
-    title: "Digital Marketing & SEO",
-    shortDescription:
-      "Data-driven SEO, PPC, and social campaigns that increase organic traffic and lower CAC.",
-    features: ["Technical SEO & Link Building", "Google Ads & Meta PPC", "Conversion Rate Optimisation"],
-    tag: "High ROI",
+    title: homepageCopy.services.cards[2].title,
+    shortDescription: homepageCopy.services.cards[2].description,
+    features: ["Technical and on-page SEO", "Google Ads and Meta campaigns", "Enquiry tracking"],
+    tag: null,
   },
   {
     id: 4, slug: "ui-ux-design",
     icon: <Palette size={20} />,
-    title: "UI/UX & Branding",
-    shortDescription:
-      "Research-backed design systems and brand identities that build trust and drive engagement.",
+    title: homepageCopy.services.cards[3].title,
+    shortDescription: homepageCopy.services.cards[3].description,
     features: ["Figma Prototyping", "Design Systems", "Brand Identity & Logo"],
     tag: null,
   },
   {
     id: 5, slug: "ai-solutions",
     icon: <Bot size={20} />,
-    title: "AI & Automation",
-    shortDescription:
-      "Custom AI integrations, LLM-powered tools, and workflow automation that slash operational costs.",
-    features: ["LLM & ChatGPT Integration", "Process Automation", "Predictive Analytics"],
-    tag: "Trending",
+    title: homepageCopy.services.cards[4].title,
+    shortDescription: homepageCopy.services.cards[4].description,
+    features: ["AI integrations", "Workflow automation", "Human review steps"],
+    tag: null,
   },
   {
     id: 6, slug: "cloud-devops",
     icon: <Cloud size={20} />,
-    title: "Cloud & DevOps",
-    shortDescription:
-      "Scalable AWS / Azure infrastructure with CI/CD pipelines, 99.9% uptime SLA, and 24/7 monitoring.",
-    features: ["AWS / Azure / GCP", "Docker & Kubernetes", "24/7 Proactive Monitoring"],
+    title: homepageCopy.services.cards[5].title,
+    shortDescription: homepageCopy.services.cards[5].description,
+    features: ["AWS, Azure and Google Cloud", "Deployment pipelines", "Monitoring and backups"],
     tag: null,
   },
   {
     id: 7, slug: "ecommerce-development",
     icon: <ShoppingCart size={20} />,
-    title: "E-Commerce Development",
-    shortDescription:
-      "High-converting Shopify, WooCommerce and headless stores with seamless payment integrations.",
+    title: homepageCopy.services.cards[6].title,
+    shortDescription: homepageCopy.services.cards[6].description,
     features: ["Shopify & WooCommerce", "Multi-Currency Payments", "Inventory & Analytics"],
     tag: null,
   },
   {
     id: 8, slug: "cyber-security",
     icon: <Shield size={20} />,
-    title: "Cyber Security",
-    shortDescription:
-      "Enterprise-grade security audits, pen testing, and compliance frameworks to protect your assets.",
-    features: ["Penetration Testing", "ISO 27001 Compliance", "Threat Monitoring & SOC"],
+    title: homepageCopy.services.cards[7].title,
+    shortDescription: homepageCopy.services.cards[7].description,
+    features: ["Security assessments", "Risk prioritization", "Remediation guidance"],
     tag: null,
   },
 ];
@@ -685,34 +668,14 @@ export function ServicesSection() {
               id="services-heading"
               className="text-3xl sm:text-4xl xl:text-[2.4rem] font-semibold text-[#0f2a6b] leading-[1.18]"
             >
-              Leading{" "}
-              <span className="text-[#e8a020]">Web &amp; Software</span>
-              <br />
-              Development Company{" "}
-              <span
-                className="relative whitespace-nowrap"
-                style={{
-                  background: "linear-gradient(90deg, #1a3fa0, #2952cc)",
-                  WebkitBackgroundClip: "text",
-                  WebkitTextFillColor: "transparent",
-                }}
-              >
-                in India
-              </span>
+              Web, app and <span className="text-[#e8a020]">software development</span> services
             </h2>
             {/* Description — keyword-dense for SEO */}
             <p
               {...fadeUp(0.15)}
               className="text-[#4a5578] text-base sm:text-lg leading-relaxed max-w-2xl font-light"
             >
-              Digitonix is a trusted{" "}
-              <strong className="font-semibold text-[#0f2a6b]">
-                web development and mobile app development company in Jaipur
-              </strong>
-              , serving startups and enterprises across India since 2011. With{" "}
-              <strong className="font-semibold text-[#0f2a6b]">500+ delivered projects</strong> and
-              a 98% satisfaction rate, we build scalable, SEO-ready digital products that grow your
-              business.
+              {homepageCopy.services.intro}
             </p>
 
             {/* Stats row */}
@@ -734,7 +697,7 @@ export function ServicesSection() {
 
             {/* Trust pills */}
             <div {...fadeUp(0.22)} className="flex flex-wrap gap-2">
-              {["ISO 9001:2015 Certified", "NASSCOM Member", "Google Partner", "24/7 Support"].map(
+              {["Project scoping", "Launch planning", "Handover", "Ongoing support options"].map(
                 (t) => (
                   <span
                     key={t}
@@ -762,14 +725,14 @@ export function ServicesSection() {
               {/* Heading */}
               <div className="mb-4">
                 <h3 className="text-xl font-bold text-[#c62828]">
-                  Contact Now
+                  Tell us about your project
                 </h3>
                 <p className="text-slate-500 text-sm font-medium">
-                  Please provide your project information
+                  {homepageCopy.services.formIntro}
                 </p>
               </div>
 
-              <LeadForm />
+              <LeadForm privacyNotice={homepageCopy.services.privacy} />
             </div>
           </div>
         </div>
@@ -779,9 +742,9 @@ export function ServicesSection() {
           {/* Section header row */}
           <div className="flex items-center gap-4 mb-8">
             <div>
-              <h3 className="text-[#0f2a6b] font-semibold text-3xl">What We Offer</h3>
+              <h3 className="text-[#0f2a6b] font-semibold text-3xl">Explore our services</h3>
               <p className="text-slate-600 text-sm mt-0.5">
-                End-to-end digital solutions for modern businesses
+                {homepageCopy.services.gridIntro}
               </p>
             </div>
             <div className="flex-1 h-px bg-gradient-to-r from-[#1a3fa0]/15 to-transparent" />
@@ -869,7 +832,7 @@ function HoverCard({ label, icon, index, slug }: { label: string; icon: React.Re
 }
 
 /* ── Main Section ── */
-export function HireDevelopersSection() {
+export function HireDevelopersSection({ homepage = false }: { homepage?: boolean } = {}) {
   const liveHireData = usePageContent("hireus", originalHireData);
   const developers = liveHireData.developers.map((dev, index) => { const Icon = developerIcons[index % developerIcons.length]; return { label: hireRoles.find(role => role.slug === dev.slug)?.label || `${dev.technology} Specialist`, slug: dev.slug, icon: <Icon size={16} /> } });
   const ref = useRef(null);
@@ -908,7 +871,7 @@ export function HireDevelopersSection() {
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#1a3fa0]/15 mb-6"
             >
               <span className="text-xs font-semibold uppercase tracking-widest text-[#1a3fa0]">
-                Hire Dedicated Developers
+                {homepage ? homepageCopy.hire.label : "Hire Dedicated Developers"}
               </span>
             </div>
 
@@ -917,8 +880,7 @@ export function HireDevelopersSection() {
               {...fadeUp(0.08)}
               className="text-3xl sm:text-4xl xl:text-[2.4rem] font-semibold text-[#0f2a6b] leading-[1.18]"
             >
-              Hire Expert Developers for
-              <span className="text-[#e8a020]"> Web, Mobile & Software Development</span>
+              {homepage ? <>Add a developer <span className="text-[#e8a020]">to the team you already have</span></> : <>Hire Expert Developers for <span className="text-[#e8a020]">Web, Mobile &amp; Software Development</span></>}
             </h2>
 
             {/* Divider */}
@@ -932,31 +894,21 @@ export function HireDevelopersSection() {
               {...fadeUp(0.16)}
               className="text-[#4a5578] text-base leading-relaxed mb-4"
             >
-              Digitonix is a trusted software development company delivering custom
-              software development, web application development, mobile app development,
-              and AI-powered digital solutions for startups, enterprises, and growing
-              businesses worldwide.
+              {homepage ? homepageCopy.hire.intro : "Digitonix is a trusted software development company delivering custom software development, web application development, mobile app development, and AI-powered digital solutions for startups, enterprises, and growing businesses worldwide."}
             </p>
 
             <p
               {...fadeUp(0.20)}
               className="text-[#4a5578] text-base leading-relaxed mb-4"
             >
-              Hire dedicated developers with expertise in React.js, Next.js, Node.js,
-              React Native, Flutter, Laravel, WordPress, Python, and cloud technologies.
-              Our development teams build scalable, secure, and high-performance digital
-              products tailored to your business goals.
+              {homepage ? homepageCopy.hire.roles : "Hire dedicated developers with expertise in React.js, Next.js, Node.js, React Native, Flutter, Laravel, WordPress, Python, and cloud technologies. Our development teams build scalable, secure, and high-performance digital products tailored to your business goals."}
             </p>
 
-            <p
-              {...fadeUp(0.24)}
-              className="text-[#4a5578] text-base leading-relaxed mb-8"
-            >
-              Whether you need a dedicated development team, offshore developers,
-              enterprise software solutions, SaaS platforms, eCommerce applications,
-              CRM systems, or AI-driven products, we help businesses accelerate growth
-              with innovative technology solutions.
-            </p>
+            {!homepage && (
+              <p {...fadeUp(0.24)} className="text-[#4a5578] text-base leading-relaxed mb-8">
+                Whether you need a dedicated development team, offshore developers, enterprise software solutions, SaaS platforms, eCommerce applications, CRM systems, or AI-driven products, we help businesses accelerate growth with innovative technology solutions.
+              </p>
+            )}
 
             {/* CTA */}
             <div {...fadeUp(0.32)}>
@@ -1056,7 +1008,7 @@ export function HireDevelopersSection() {
                   Don't see your stack?
                 </p>
                 <p className="text-xs">
-                  We hire for any technology. Tell us what you need.
+                  {homepage ? "Tell us what you’re using and where you need help." : "We hire for any technology. Tell us what you need."}
                 </p>
               </div>
               <Link
@@ -1076,12 +1028,7 @@ export function HireDevelopersSection() {
           className="mt-8 p-5 rounded-2xl border border-[#1a3fa0]/10 bg-white/70"
         >
           <p className="text-sm text-[#6b7a9e] leading-relaxed">
-            Digitonix provides website development services, mobile application
-            development, custom software development, UI/UX design, cloud solutions,
-            DevOps consulting, AI development services, and enterprise software
-            solutions. Businesses across India and international markets trust our
-            experienced developers to build reliable, scalable, and growth-focused
-            digital products.
+            {homepage ? "Look for a role that fits the work. If you’re not sure which one you need, bring an example task or a short list of priorities to the first call." : "Digitonix provides website development services, mobile application development, custom software development, UI/UX design, cloud solutions, DevOps consulting, AI development services, and enterprise software solutions. Businesses across India and international markets trust our experienced developers to build reliable, scalable, and growth-focused digital products."}
           </p>
         </div>
       </div>
@@ -1249,7 +1196,7 @@ export function IndustriesSection({setIsModalOpen}) {
              border border-[#1a3fa0]/15 shadow-sm mb-6"
             >
               <span className="text-xs font-bold uppercase tracking-widest text-[#1a3fa0]">
-                Industry-Specific Software Solutions
+                {homepageCopy.industries.label}
               </span>
             </div>
 
@@ -1258,17 +1205,14 @@ export function IndustriesSection({setIsModalOpen}) {
               {...fadeUp(0.08)}
               className="text-3xl sm:text-4xl mb-3 xl:text-[2.4rem] font-semibold text-[#0f2a6b] leading-[1.18]"
             >
-              Custom Software Development
-              <span className="text-[#e8a020]"> For Every Industry</span>
+              Custom software
+              <span className="text-[#e8a020]"> for the way you work</span>
             </h2>
             <p
               {...fadeUp(0.16)}
               className="text-[#4a5578] text-base leading-relaxed"
             >
-              From healthcare, fintech, education, eCommerce, real estate, logistics,
-              manufacturing, and travel to startups and enterprises, we build secure,
-              scalable, and high-performance digital products that drive measurable
-              business growth.
+              {homepageCopy.industries.paragraphs[0]}
             </p>
           </div>
 
@@ -1278,12 +1222,7 @@ export function IndustriesSection({setIsModalOpen}) {
               {...fadeUp(0.14)}
               className="text-[#4a5578] text-base sm:text-lg leading-relaxed mb-6"
             >
-              Digitonix delivers industry-focused software development services,
-              helping businesses streamline operations, automate workflows, improve
-              customer experiences, and accelerate digital transformation. Our team
-              develops custom web applications, mobile apps, enterprise software,
-              SaaS platforms, AI solutions, and cloud-based systems tailored to the
-              unique requirements of each industry.
+              {homepageCopy.industries.paragraphs[1]}
             </p>
 
 

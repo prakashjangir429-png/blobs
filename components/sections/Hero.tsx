@@ -82,19 +82,21 @@ export function Hero({ slides }) {
                 </div>
               </AnimatePresence>
 
+              <h1 className="sr-only">{slides[0].title.join("").trim()}</h1>
+
               {/* Headline */}
               <div className="mb-3 relative">
                 <AnimatePresence mode="wait">
                   <div
                     key={`title-${current}`}
                   >
-                    <h1 className="font-semibold text-[clamp(2rem,8vw,2.6rem)] text-[#0f2a6b]">
+                    <p aria-hidden={current === 0 || undefined} className="font-semibold text-[clamp(2rem,8vw,2.6rem)] text-[#0f2a6b]">
                       {slide.title.map((line, i) => (
                         <span key={i} className={`mr-3 ${i === slide.accent ? 'gold-word' : ''}`}>
                           {line}
                         </span>
                       ))}
-                    </h1>
+                    </p>
                   </div>
                 </AnimatePresence>
               </div>
@@ -115,14 +117,14 @@ export function Hero({ slides }) {
                 className="flex flex-wrap gap-2 mb-8"
                 
               >
-                <Link href="https://wa.me/" className="btn-primary">
+                <Link href="https://wa.me/919887120429" className="btn-primary">
                   <MessageCircle size={17} />
-                  <span>WhatsApp Now</span>
+                  <span>Chat on WhatsApp</span>
                   <ArrowRight size={16} />
                 </Link>
                 <Link href="/contact" className="btn-secondary">
                   <Phone size={17} />
-                  <span>Contact Us</span>
+                  <span>Discuss your project</span>
                 </Link>
               </div>
 
@@ -131,7 +133,7 @@ export function Hero({ slides }) {
                 className="flex flex-wrap gap-5"
                
               >
-                {['Free Consultation', 'No Hidden Costs', '24/7 Support'].map((t) => (
+                {['Discuss your goals', 'Clear project scope', 'Plan for handover'].map((t) => (
                   <div key={t} className="trust-item">
                     <div className="trust-check">
                       <svg width="10" height="10" viewBox="0 0 10 10" fill="none">

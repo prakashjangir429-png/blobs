@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import BlogSection from "./pages/blogs";
 
-export default function LatestBlogs() {
+export default function LatestBlogs({ homepage = false }: { homepage?: boolean } = {}) {
   const [posts, setPosts] = useState<unknown[]>([]);
   const [error, setError] = useState(false);
   const [loaded, setLoaded] = useState(false);
@@ -29,10 +29,10 @@ export default function LatestBlogs() {
     return (
       <section className="border-t border-slate-100 px-5 py-12 text-center">
         <h2 className="text-xl font-semibold text-[#0f2a6b]">
-          Latest from Digitonix
+          {homepage ? "Practical guides from Digitonix" : "Latest from Digitonix"}
         </h2>
         <p className="mt-3 text-sm text-slate-500">
-          Articles are temporarily unavailable.
+          We couldn’t load the latest articles.
         </p>
         <button
           onClick={() => refresh((value) => value + 1)}
@@ -46,7 +46,7 @@ export default function LatestBlogs() {
     return (
       <section className="border-t border-slate-100 bg-white px-5 py-12 text-center">
         <h2 className="text-2xl font-bold text-[#0f2a6b]">
-          Latest from Digitonix
+          {homepage ? "Practical guides from Digitonix" : "Latest from Digitonix"}
         </h2>
         <p className="mt-3 text-sm text-slate-500">
           Our latest articles will appear here as soon as they are published.
@@ -79,5 +79,5 @@ export default function LatestBlogs() {
         </div>
       </section>
     );
-  return <BlogSection blogPosts={posts} />;
+  return <BlogSection blogPosts={posts} homepage={homepage} />;
 }

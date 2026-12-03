@@ -178,7 +178,7 @@ export function BlogCard({
   );
 }
 
-export default function BlogSection({ blogPosts }: { blogPosts: any[] }) {
+export default function BlogSection({ blogPosts, homepage = false }: { blogPosts: any[]; homepage?: boolean }) {
   const track = useRef<HTMLDivElement>(null);
   const [newsletterBusy, setNewsletterBusy] = useState(false);
   const [newsletterMessage, setNewsletterMessage] = useState("");
@@ -245,7 +245,7 @@ export default function BlogSection({ blogPosts }: { blogPosts: any[] }) {
               >
                 Digitonix
               </span>{" "}
-              Blog & Resources
+              {homepage ? "Guides for your next project" : "Blog & Resources"}
             </motion.h2>
 
             <motion.p
@@ -254,7 +254,7 @@ export default function BlogSection({ blogPosts }: { blogPosts: any[] }) {
               transition={{ duration: 0.5, delay: 0.14 }}
               className="text-[#4a5578] text-base sm:text-lg font-light leading-relaxed"
             >
-              Expert insights on{" "}
+              {homepage ? "Planning a website or trying to improve one? Read our guides on migrations, local SEO, and the choices that affect how a site performs after launch." : <>Expert insights on{" "}
               <span className="font-semibold text-[#0f2a6b]">
                 web development
               </span>
@@ -266,7 +266,7 @@ export default function BlogSection({ blogPosts }: { blogPosts: any[] }) {
               <span className="font-semibold text-[#0f2a6b]">mobile apps</span>,
               and{" "}
               <span className="font-semibold text-[#0f2a6b]">AI solutions</span>{" "}
-              to help your business grow.
+              to help your business grow.</>}
             </motion.p>
           </div>
 

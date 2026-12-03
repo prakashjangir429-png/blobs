@@ -275,7 +275,7 @@ function TestimonialCard({
   )
 }
 
-export default function Testimonials() {
+export default function Testimonials({ homepage = false }: { homepage?: boolean } = {}) {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: "-60px" })
   const [currentSlide, setCurrentSlide] = useState(0)
@@ -309,7 +309,7 @@ export default function Testimonials() {
           "linear-gradient(rgba(26,63,160,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(26,63,160,0.025) 1px, transparent 1px)",
         backgroundSize: "48px 48px",
       }}
-      aria-label="Client testimonials and reviews for Digitonix - Best IT Company in Jaipur"
+      aria-label="Digitonix client testimonials"
     >
 
       {/* Header */}
@@ -340,7 +340,7 @@ export default function Testimonials() {
               }}
               className="text-3xl sm:text-4xl mb-3 xl:text-[2.4rem] font-semibold text-[#0f2a6b] leading-[1.18]"
             >
-              Trusted by{" "}
+              {homepage ? "What clients " : "Trusted by "}
               <span
                 className="relative inline-block"
                 style={{
@@ -349,10 +349,9 @@ export default function Testimonials() {
                   WebkitTextFillColor: "transparent",
                 }}
               >
-                500+ Businesses
+                {homepage ? "say about the work" : "500+ Businesses"}
               </span>
-              <br />
-              Across{" "}
+              {!homepage && <><br />Across{" "}
               <span
                 style={{
                   background: "linear-gradient(135deg, #e8a020, #f0b832)",
@@ -360,8 +359,8 @@ export default function Testimonials() {
                   WebkitTextFillColor: "transparent",
                 }}
               >
-                India & Beyond
-              </span>
+                India &amp; Beyond
+              </span></>}
             </motion.h2>
             <motion.p
               initial={{ opacity: 0, y: 14 }}
@@ -369,7 +368,7 @@ export default function Testimonials() {
               transition={{ duration: 0.5, delay: 0.14 }}
               className="text-[#4a5578] text-base sm:text-lg font-light leading-relaxed"
             >
-              Real results from real clients. See how our{" "}
+              {homepage ? "Read how clients describe their experience with our websites, mobile apps and marketing work." : <>Real results from real clients. See how our{" "}
               <span className="font-semibold text-[#0f2a6b]">
                 web development
               </span>
@@ -381,7 +380,7 @@ export default function Testimonials() {
               <span className="font-semibold text-[#0f2a6b]">
                 SEO & digital marketing
               </span>{" "}
-              services help startups and enterprises achieve measurable growth.
+              services help startups and enterprises achieve measurable growth.</>}
             </motion.p>
           </div>
 

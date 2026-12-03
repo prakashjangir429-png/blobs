@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "title": "IT Company in Jaipur | Digitonix",
+    "description": "Digitonix is a Jaipur-based IT company offering website and web app development, mobile app and custom software development and SEO services. Give us your requirements to get a project plan in writing."
+  },
+  "hero": [
+    "An online store based in Jaipur might want to build a small web app that turns product enquiries into WhatsApp messages, while an enterprise might want to stop its sales team from chasing leads on spreadsheets. These are the kind of apps, websites and custom software solutions that we build at Digitonix.",
+    "Before touching code, we map the journey of a person in your business. For example, if we're building a CRM, we might look at how enquiries come in, how they are assigned to team members and what happens if an enquiry isn't followed up."
+  ],
+  "technology": {
+    "heading": "Technologies we build with",
+    "description": "We recommend a stack around who will maintain the website or web app when we have finished building it. We might pick Next.js if the website has lots of content, choose Flutter if the new app will be built for iOS and Android, or opt for Node.js if that is the best technology to build the backend API with."
+  },
+  "about": {
+    "heading": "About Digitonix",
+    "paragraphs": [
+      "We help companies in Jaipur and remotely across the country. We find out what their goals are – whether that is simply creating a more modern website, making a customer portal or building a mobile app that a business' field agents can use.",
+      "Have an app or a website that's functional but less than ideal? There's probably no need to build from scratch. Tell us about what's poor, breakable and difficult for non-techy members of your team to update."
+    ]
+  },
+  "services": {
+    "intro": "Improve or add features to an existing web site or web application and build a web site or application that will be simple for an internal team to manage after it's launch. Add new features that integrate a web site or web application with a business back-end system, a third party software service in the cloud or on premise.",
+    "formIntro": "Submit your specifications, what is at hand and when you would like to start.",
+    "privacy": "These will be employed to reply to your request for information.",
+    "gridIntro": "Look carefully at each listing prior to making a request for a price.",
+    "cards": [
+      {
+        "title": "Web Development",
+        "description": "If you're designing a new web application, site or customer portal or improving and existing product or software platform in any way, ensure that your internal development resources can support the web application once it's deployed."
+      },
+      {
+        "title": "Mobile App Development",
+        "description": "Outline your business or application key user journeys, build a prototype, and validate it on users' devices."
+      },
+      {
+        "title": "Digital Marketing & SEO",
+        "description": "Find ways for your customers to reach you online - whether through Google search, an ad, or on social media."
+      },
+      {
+        "title": "UI/UX & Branding",
+        "description": "Identify points at which users lose interest, improve your mobile or web UI and build a high fidelity, code-free, interactive prototype of your web or mobile product."
+      },
+      {
+        "title": "AI & Automation",
+        "description": "Implement automation for one, small part of a workflow, like triaging requests or searching your internal knowledgebase, then have a human evaluate the results."
+      },
+      {
+        "title": "Cloud & DevOps",
+        "description": "Set up deployment, monitoring, and backup procedures to allow for change tracking, fault isolation and reversion."
+      },
+      {
+        "title": "E-Commerce Development",
+        "description": "For example, you could implement a product catalogue, and checkout flow."
+      },
+      {
+        "title": "Cyber Security",
+        "description": "Conduct a security audit on your application and address the fixes that yield the highest return."
+      }
+    ]
+  },
+  "hire": {
+    "label": "Hire Dedicated Developers",
+    "intro": "Have a ticket no one wants to take on? Send it our way. A React developer for the short stretch, or a team to take the project on. It depends where you got stuck.",
+    "roles": "Other roles: Next.js, Node.js and Flutter."
+  },
+  "industries": {
+    "label": "Use cases and industries",
+    "paragraphs": [
+      "Imagine the checkout and purchase process even if you aren't selling a product online. It's possible that the management or business department might want to have a dashboard to look at overdue and pending orders. Start with reverse engineering their process, which software are they using and how?",
+      "Choose an industry or process below that you want to automate. Who does this today? What do they need to see before they can do it? That's where we'd begin."
+    ]
+  },
+  "faq": [
+    {
+      "question": "How much should a new website cost?",
+      "answer": "The answer depends greatly on what kind of a site it is: is it a simple business website or does it involve e-commerce and other, more complex functionality? Perhaps have a look at the website prices before making contact."
+    },
+    {
+      "question": "Is it possible to redesign my website instead of building it anew?",
+      "answer": "Certainly. Go through the enquiry history with us. A page that looks dated might be the one bringing in most of the calls. Wherever a page moves, the old link should still get the visitor to the right place. Send a test enquiry before the new site goes live."
+    },
+    {
+      "question": "Can you help with SEO after launch?",
+      "answer": "Yes. Bring a Search Console export if you have one; we'll use it alongside a check of the site itself."
+    }
+  ],
+  "contact": {
+    "heading": "Tell us what you want to build",
+    "description": "Tell me a bit about what you do, the audience of the project and whether there is a hard deadline. If you're not sure what you need, just tell me about your project."
+  }
+}

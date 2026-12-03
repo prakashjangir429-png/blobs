@@ -7,10 +7,12 @@ export default function LeadForm({
   service = "",
   kind = "enquiry",
   compact = false,
+  privacyNotice = "We use your details to respond to your enquiry.",
 }: {
   service?: string;
   kind?: "enquiry" | "career";
   compact?: boolean;
+  privacyNotice?: string;
 }) {
   const id = useId();
   const [busy, setBusy] = useState(false);
@@ -171,7 +173,7 @@ export default function LeadForm({
             : "Get a free consultation"}
       </button>
       <p className="text-center text-xs text-slate-500">
-        We use your details to respond to your enquiry.
+        {privacyNotice}
       </p>
     </form>
   );
