@@ -51,48 +51,55 @@ import {
 import { CTASection } from "@/components/pages/aboutus";
 import DynamicIcon from "../DynamicIcon";
 
-export default function ServiceDetailPage({service}) {
+const verifiedHeadings = new Set([
+  "What we build",
+  "What we do",
+  "How we work",
+  "Why trust Digitonix?",
+  "Do I need ads and SEO together?",
+  "Can you guarantee page one on Google?",
+  "Will a redesign affect my Google traffic?",
+  "Should I start with Shopify or WooCommerce?",
+]);
+
+export default function ServiceDetailPage({ service, verifiedText }: {
+  service: any;
+  verifiedText?: string;
+}) {
+  const [verifiedTitle, verifiedIntro, ...verifiedBlocks] = verifiedText?.split("\n\n") ?? [];
 
   return (
     <div className="min-h-screen bg-white overflow-x-hidden">
+      <HeroSection service={service} verifiedTitle={verifiedTitle} verifiedIntro={verifiedIntro} />
 
-      <HeroSection service={service} />
+      {verifiedText ? (
+        <article aria-label="About this service" data-verified-service-copy
+          className="mx-auto max-w-4xl space-y-5 px-6 py-14 sm:py-20">
+          {verifiedBlocks.map((block, index) => verifiedHeadings.has(block)
+            ? <h2 key={index} className="pt-5 text-2xl font-semibold text-[#0f2a6b] sm:text-3xl">{block}</h2>
+            : <p key={index} className="text-base leading-relaxed text-[#4a5578] sm:text-lg">{block}</p>
+          )}
+        </article>
+      ) : (
+        <>
+          <OverviewSection service={service} />
+          <FeaturesSection service={service} />
+          <TechStackSection service={service} />
+          <ServiceProcessSection service={service} />
+          <WhyChooseServiceSection service={service} />
+        </>
+      )}
 
-      {/* ── OVERVIEW SECTION ── */}
-      <OverviewSection service={service}/>
-
-      {/* ── FEATURES & BENEFITS ── */}
-      <FeaturesSection service={service}/>
-
-      {/* ── TECH STACK ── */}
-      <TechStackSection service={service} />
-
-      {/* ── PROCESS ── */}
-      <ServiceProcessSection service={service}/>
-
-      {/* ── WHY CHOOSE US FOR THIS SERVICE ── */}
-      <WhyChooseServiceSection service={service} />
-
-      {/* ── PRICING / PACKAGES ── */}
-      <PricingSection service={service}/>
-
-      {/* ── CASE STUDIES / PORTFOLIO ── */}
+      <PricingSection service={service} />
       <CaseStudiesSection service={service} />
-
-      {/* ── FAQ ── */}
-      <FAQSection service={service}  />
-
-      {/* ── RELATED SERVICES ── */}
+      {!verifiedText && <FAQSection service={service} />}
       <RelatedServicesSection service={service} />
-
-      {/* ── CTA ── */}
       <CTASection service={service} />
     </div>
   );
 }
 
-
-function HeroSection({ service }: any) {
+function HeroSection({ service, verifiedTitle, verifiedIntro }: any) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true });
   const heroData = service.hero;
@@ -168,14 +175,15 @@ function HeroSection({ service }: any) {
               <h1
                 className="text-3xl sm:text-4xl md:text-[2.6rem] font-semibold text-[#0f2a6b] leading-[1.25] mb-6"
               >
-                <span className="gold-word">{heroData.title} </span>{" "}
-                {heroData.highlightedWord}
+                {verifiedTitle ?? (
+                  <><span className="gold-word">{heroData.title} </span>{" "}{heroData.highlightedWord}</>
+                )}
               </h1>
 
               {/* Description */}
               <p
                 className="text-[#4a5578] text-base sm:text-lg leading-relaxed mb-4 font-light"
-              >{heroData.description}
+              >{verifiedIntro ?? heroData.description}
               </p>
 
               {/* Trust points */}

@@ -3,6 +3,13 @@ import type { Metadata } from "next";
 import { pageContent } from "@/lib/server/content";
 export const dynamic = "force-dynamic";
 import Link from "next/link";
+import verifiedCopy from "@/data/verified-service-copy.json";
+
+function getVerifiedCopy(slug: string) {
+  return Object.hasOwn(verifiedCopy, slug)
+    ? verifiedCopy[slug as keyof typeof verifiedCopy]
+    : undefined;
+}
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const { slug } = await params;
@@ -11,7 +18,9 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 
   const seo = servicesData?.seo.find((s) => s.slug == slug);
 
-  if (!seo) {
+  const verified = getVerifiedCopy(slug);
+
+  if (!service || (!seo && !verified)) {
     return {
       title: "Service Not Found | Digitonix",
       description: "The requested service page could not be found.",
@@ -19,16 +28,16 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   }
 
   return {
-    title: seo.metaTitle || `${service.name} Services | Digitonix`,
-    description: seo.metaDescription || `Professional ${service.name} services by Digitonix.`,
-    keywords: [...seo.metaKeywords?.split(", "), "Digitonix", "best it company Jaipur", "IT services", "web development", "mobile app development", "digital marketing"] || [service.name, "Digitonix", "best it company Jaipur", "IT services", "web development", "mobile app development", "digital marketing"],
+    title: verified?.metaTitle || seo?.metaTitle || `${service.name} Services | Digitonix`,
+    description: verified?.metaDescription || seo?.metaDescription || `Professional ${service.name} services by Digitonix.`,
+    keywords: verified?.metaKeywords.split(", ") ?? [...(seo?.metaKeywords?.split(", ") ?? [service.name]), "Digitonix", "best it company Jaipur", "IT services", "web development", "mobile app development", "digital marketing"],
     authors: [{ name: "Digitonix" }],
     creator: "Digitonix",
     publisher: "Digitonix",
 
     openGraph: {
-      title: service.metaTitle || service.metaTitle || `${service.name} | Digitonix`,
-      description: service.metaDescription || service.metaDescription || `Expert ${service.name} services by Digitonix.`,
+      title: verified?.metaTitle || service.metaTitle || `${service.name} | Digitonix`,
+      description: verified?.metaDescription || service.metaDescription || `Expert ${service.name} services by Digitonix.`,
       url: `https://www.digitonix.in/services/${slug}`,
       siteName: "Digitonix",
       locale: "en_US",
@@ -45,8 +54,8 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 
     twitter: {
       card: "summary_large_image",
-      title: service.metaTitle || `${service.name} | Digitonix`,
-      description: service.metaDescription || service.metaDescription || `${service.name} services by Digitonix.`,
+      title: verified?.metaTitle || service.metaTitle || `${service.name} | Digitonix`,
+      description: verified?.metaDescription || service.metaDescription || `${service.name} services by Digitonix.`,
       images: ["https://www.digitonix.in/log.png"],
     },
 
@@ -87,6 +96,13 @@ export default async function ServiceDetail({ params }: { params: { slug: string
     );
   }
 
+  const verified = getVerifiedCopy(slug);
+  const blocks = verified?.text.split("\n\n");
+  const questionIndex = blocks?.findIndex((block) => block.length < 100 && block.endsWith("?") && !block.startsWith("Why trust")) ?? -1;
+  const faqs = blocks && questionIndex >= 0
+    ? [{ question: blocks[questionIndex], answer: blocks[questionIndex + 1] }]
+    : service.faq?.faqs;
+
   // Generate dynamic schema based on service
   const schema = {
     "@context": "https://schema.org",
@@ -110,7 +126,7 @@ export default async function ServiceDetail({ params }: { params: { slug: string
         "@type": "Service",
         "@id": `https://www.digitonix.in/services/${slug}#service`,
         name: service.ogTitle || service.name,
-        description: service.ogDescription || service.metaDescription,
+        description: verified?.metaDescription || service.ogDescription || service.metaDescription,
         provider: {
           "@id": "https://www.digitonix.in/#organization",
         },
@@ -156,7 +172,7 @@ export default async function ServiceDetail({ params }: { params: { slug: string
       },
       {
         "@type": "FAQPage",
-        mainEntity: service.faq?.faqs?.map((faq) => ({
+        mainEntity: faqs?.map((faq) => ({
           "@type": "Question",
           name: faq.question,
           acceptedAnswer: {
@@ -190,7 +206,7 @@ export default async function ServiceDetail({ params }: { params: { slug: string
           __html: JSON.stringify(schema),
         }}
       />
-      <ServiceDetailPage service={service} />
+      <ServiceDetailPage service={service} verifiedText={verified?.text} />
     </>
   );
 }
