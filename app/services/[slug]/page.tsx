@@ -99,9 +99,11 @@ export default async function ServiceDetail({ params }: { params: { slug: string
   const verified = getVerifiedCopy(slug);
   const blocks = verified?.text.split("\n\n");
   const questionIndex = blocks?.findIndex((block) => block.length < 100 && block.endsWith("?") && !block.startsWith("Why trust")) ?? -1;
-  const faqs = blocks && questionIndex >= 0
-    ? [{ question: blocks[questionIndex], answer: blocks[questionIndex + 1] }]
-    : service.faq?.faqs;
+  const faqs = verified && "faqs" in verified
+    ? verified.faqs
+    : blocks && questionIndex >= 0
+      ? [{ question: blocks[questionIndex], answer: blocks[questionIndex + 1] }]
+      : service.faq?.faqs;
 
   // Generate dynamic schema based on service
   const schema = {

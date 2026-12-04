@@ -52,6 +52,10 @@ import { CTASection } from "@/components/pages/aboutus";
 import DynamicIcon from "../DynamicIcon";
 
 const verifiedHeadings = new Set([
+  "What we design",
+  "Show us the site you want to improve",
+  "Could you redesign our website without touching all the pages?",
+  "Can our own developers build it?",
   "What we build",
   "What we do",
   "How we work",

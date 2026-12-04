@@ -22,5 +22,21 @@
     "metaTitle": "Ecommerce Website Development | Digitonix",
     "metaDescription": "Build or migrate an ecommerce website on Shopify, WooCommerce or a custom stack. Scope product catalogues, checkout, payments and fulfilment.",
     "metaKeywords": "ecommerce website development, ecommerce website development company, Shopify development services, WooCommerce development services"
+  },
+  "website-design": {
+    "text": "Website Design Services\n\nWould they know what your business is all about just by visiting your website? Would they be able to choose the correct service and take the next step? This is exactly what Digitonix thinks about when designing a website.\n\nWhat we design\n\nWe design service websites, product pages and enquiry flows. Our responsive web design covers desktop and mobile screens, with buttons, forms and page sections you can reuse. If it's a redesign, we audit your current site, identifying parts which perform well. Even if a page needs a fresh design, the navigation your users are familiar with may be best left untouched.\n\nHow we work\n\nBring your existing website to the first meeting. Show us the pages you like and don’t like. What do customers call you about the most? Using that information we can determine the content that should go on each page and if some pages should be combined.\n\nWith this information we’ll create a design prototype in Figma and ask you to test it on both a computer and your phone. Begin on the services page and see if you can easily get to the contact form.\n\nOnce you’ve given us feedback on the prototype we’ll finalize the design and give the files to your developers along with reusable components, design assets and guidelines on how to implement each element. We’ll flag any design decisions that are still open.\n\nWhy trust Digitonix?\n\nSince 2011 we have been building and supporting digital projects. Why not ask us to see some examples and what we delivered? We will agree upfront which pages/prototypes/handover files etc are included so that you know when the design is ready to go to your dev team\n\nCould you redesign our website without touching all the pages?\n\nSure. Often redesigning the most visited pages is enough. We will talk to you to identify the important layouts and contents and to see if a new layout influences other pages in the website.\n\nCan our own developers build it?\n\nYes. Please tell us what their resources are, so we can design with these limitations in mind, and deliver files that they can utilize.\n\nShow us the site you want to improve\n\nYou can provide us with a link, a couple of screenshots or a brief note on your new website. Tell us what functionality you are expecting from your site and we'll recommend how to get started.",
+    "metaTitle": "Website Design Services | Digitonix",
+    "metaDescription": "Plan a new website or redesign with Digitonix. Get responsive layouts, clickable Figma prototypes and design files your developers can build from.",
+    "metaKeywords": "website design, website design services, responsive web design, website redesign, Figma website design",
+    "faqs": [
+      {
+        "question": "Could you redesign our website without touching all the pages?",
+        "answer": "Sure. Often redesigning the most visited pages is enough. We will talk to you to identify the important layouts and contents and to see if a new layout influences other pages in the website."
+      },
+      {
+        "question": "Can our own developers build it?",
+        "answer": "Yes. Please tell us what their resources are, so we can design with these limitations in mind, and deliver files that they can utilize."
+      }
+    ]
   }
 }
