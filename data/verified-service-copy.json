@@ -38,5 +38,35 @@
         "answer": "Yes. Please tell us what their resources are, so we can design with these limitations in mind, and deliver files that they can utilize."
       }
     ]
+  },
+  "performance-optimization": {
+    "text": "Website Speed Optimization Services\n\nThe user will notice when loading an image takes too long or when clicking the \"checkout\" button gets him nowhere. With Digitonix, we look at the web pages that your users visit, determine which are slow and recommend how to improve them. Give us the page URL and explain what you were trying to do there.\n\nWhat we can help with\n\nThe picture hasn’t fully appeared yet, the menu doesn’t drop down, and the button changes its position right before clicking on it. These are three different problems, but all three can make your website feel slow.\n\nWe measure what makes up your website (images, fonts and scripts) and how long it takes for a server to answer. Core Web Vitals measure loading speed, interactivity, and layout stability. Once the problem is fixed, we measure it again under similar conditions in the lab. If there’s enough data from actual users, we review it separately.\n\nHow we work\n\n1. Show us where it slows down and tell us what you did just before it happened. We will then decide which pages and devices to test and monitor prior to implementing any updates.\n2. Identify the most significant issue. We’ll share what we found and explain what we’d fix first.\n3. Re-test. We will carry out the same activities (including a form or checkout if this was agreed to be tested). You will then receive before-and-after measurements along with details of the updates and areas that we would continue to monitor.\n\nWhy trust Digitonix?\n\nSince 2011 we've been building and maintaining digital products. Request to see the pages we've tested and we'll tell you what changed, what didn't, and why. This will help you to determine if we are suggesting a short-term solution, a strategic alteration, or something for your team to ignore.\n\nFrequently Asked Questions\n\nCan you promise us a score of 100 on PageSpeed Insights?\n\nNo. Depending on the page being tested, the testing parameters, and the underlying services used by the page, results will be different. We’ll agree on what to improve and report the results we measure.\n\nDo you have to rebuild the whole site?\n\nIn most cases, no. We will identify optimizations that can be done within the existing infrastructure and then we will recommend rebuilding the site if required.\n\nCan you test our mobile experience?\n\nYes. Send us the URL and, if you can, tell us which device you were using and what you were doing when the page slowed down.\n\nBring us your slowest page.\n\nTell us the URL and what feels slow. We’ll give you advice on where to begin with your website analysis.",
+    "metaTitle": "Website Speed Optimization Services | Digitonix",
+    "metaDescription": "Find what slows down your website. Digitonix reviews mobile load times, Core Web Vitals and key pages, then prioritizes fixes and checks the results.",
+    "metaKeywords": "website speed optimization, website performance optimization, Core Web Vitals, PageSpeed Insights, mobile website speed",
+    "faqs": [
+      {
+        "question": "Can you promise us a score of 100 on PageSpeed Insights?",
+        "answer": "No. Depending on the page being tested, the testing parameters, and the underlying services used by the page, results will be different. We’ll agree on what to improve and report the results we measure."
+      },
+      {
+        "question": "Do you have to rebuild the whole site?",
+        "answer": "In most cases, no. We will identify optimizations that can be done within the existing infrastructure and then we will recommend rebuilding the site if required."
+      },
+      {
+        "question": "Can you test our mobile experience?",
+        "answer": "Yes. Send us the URL and, if you can, tell us which device you were using and what you were doing when the page slowed down."
+      }
+    ],
+    "headings": [
+      "What we can help with",
+      "How we work",
+      "Why trust Digitonix?",
+      "Frequently Asked Questions",
+      "Can you promise us a score of 100 on PageSpeed Insights?",
+      "Do you have to rebuild the whole site?",
+      "Can you test our mobile experience?",
+      "Bring us your slowest page."
+    ]
   }
 }

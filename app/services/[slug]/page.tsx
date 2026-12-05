@@ -208,7 +208,7 @@ export default async function ServiceDetail({ params }: { params: { slug: string
           __html: JSON.stringify(schema),
         }}
       />
-      <ServiceDetailPage service={service} verifiedText={verified?.text} />
+      <ServiceDetailPage service={service} verifiedText={verified?.text} extraHeadings={verified && "headings" in verified ? verified.headings : undefined} />
     </>
   );
 }

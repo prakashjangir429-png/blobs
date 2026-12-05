@@ -66,9 +66,10 @@ const verifiedHeadings = new Set([
   "Should I start with Shopify or WooCommerce?",
 ]);
 
-export default function ServiceDetailPage({ service, verifiedText }: {
+export default function ServiceDetailPage({ service, verifiedText, extraHeadings }: {
   service: any;
   verifiedText?: string;
+  extraHeadings?: string[];
 }) {
   const [verifiedTitle, verifiedIntro, ...verifiedBlocks] = verifiedText?.split("\n\n") ?? [];
 
@@ -79,7 +80,7 @@ export default function ServiceDetailPage({ service, verifiedText }: {
       {verifiedText ? (
         <article aria-label="About this service" data-verified-service-copy
           className="mx-auto max-w-4xl space-y-5 px-6 py-14 sm:py-20">
-          {verifiedBlocks.map((block, index) => verifiedHeadings.has(block)
+          {verifiedBlocks.map((block, index) => (verifiedHeadings.has(block) || extraHeadings?.includes(block))
             ? <h2 key={index} className="pt-5 text-2xl font-semibold text-[#0f2a6b] sm:text-3xl">{block}</h2>
             : <p key={index} className="text-base leading-relaxed text-[#4a5578] sm:text-lg">{block}</p>
           )}
