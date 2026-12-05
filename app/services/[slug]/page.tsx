@@ -5,7 +5,16 @@ export const dynamic = "force-dynamic";
 import Link from "next/link";
 import verifiedCopy from "@/data/verified-service-copy.json";
 
-function getVerifiedCopy(slug: string) {
+type VerifiedServiceCopy = {
+  text: string;
+  metaTitle: string;
+  metaDescription: string;
+  metaKeywords: string;
+  headings?: string[];
+  faqs?: { question: string; answer: string }[];
+};
+
+function getVerifiedCopy(slug: string): VerifiedServiceCopy | undefined {
   return Object.hasOwn(verifiedCopy, slug)
     ? verifiedCopy[slug as keyof typeof verifiedCopy]
     : undefined;
@@ -99,7 +108,7 @@ export default async function ServiceDetail({ params }: { params: { slug: string
   const verified = getVerifiedCopy(slug);
   const blocks = verified?.text.split("\n\n");
   const questionIndex = blocks?.findIndex((block) => block.length < 100 && block.endsWith("?") && !block.startsWith("Why trust")) ?? -1;
-  const faqs = verified && "faqs" in verified
+  const faqs = verified?.faqs
     ? verified.faqs
     : blocks && questionIndex >= 0
       ? [{ question: blocks[questionIndex], answer: blocks[questionIndex + 1] }]
@@ -208,7 +217,7 @@ export default async function ServiceDetail({ params }: { params: { slug: string
           __html: JSON.stringify(schema),
         }}
       />
-      <ServiceDetailPage service={service} verifiedText={verified?.text} extraHeadings={verified && "headings" in verified ? verified.headings : undefined} />
+      <ServiceDetailPage service={service} verifiedText={verified?.text} extraHeadings={verified?.headings} />
     </>
   );
 }
