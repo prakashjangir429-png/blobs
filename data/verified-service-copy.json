@@ -128,5 +128,30 @@
         "Does a PWA work offline?",
         "Can a PWA replace a native app?"
       ]
+    },
+    "saas-development": {
+      "text": "SaaS Product Development Services\n\nYour first user registers. Are they able to onboard a teammate and complete their intended goal without contacting you? And then, when the next customer signs up, what then? These are the starting points we use when designing a SaaS.\n\nDigitonix works with teams creating a SaaS MVP and companies turning an in-house application into a subscription product. We'll guide you in making the all-important decision on what features to include in the initial release, and which to defer.\n\nWhat we build\n\nYour SaaS MVP doesn't have to feature everything on your roadmap. We'll focus on delivering the first task that your customers have to accomplish and then plan out what features belong to each workspace. Whether you want to plan multi-tenant SaaS development or add subscription billing integration, we'll determine which features are essential for your first customer and which can be held off.\n\nHow we work\n\nFirst, show us what your first customer needs to do. We will identify what is required for a suitable SaaS MVP and test this across a number of different test environments. Alongside this we will test common situations such as when a teammate leaves or a payment fails. We will also test the standard onboarding process. We will then provide you with full details of our testing completed ahead of launch. Further, we will establish who will be responsible for managing your product releases, billing and support.\n\nWhy us?\n\nDigitonix has been providing digital solutions since 2011. Ask us about a similar project and what our team worked on. For every project we will define what is part of the base solution. Where further charges or time is required, we will advise you of this before work commences.\n\nFrequently asked questions\n\nDoes my SaaS MVP need subscription billing?\n\nNot necessarily. You might be able to invoice per pilot, but you'll still have to define who is allowed to log in and what a customer is permitted to view.\n\nCan you productise your internal tool as SaaS?\n\nLet's take a look at the current set-up. An internal tool may depend on a company-wide log-in or assume that support is a desk away. We'll look at what changes are needed to facilitate customer log-ins, onboarding, and support.\n\nTell us about your product\n\nTell us who will use your product. Specify what you want the tool to do first and foremost, and explain a revenue stream for your product. If you have a working prototype or an internal tool, share a link if you can.",
+      "metaTitle": "SaaS Product Development Services | Digitonix",
+      "metaDescription": "Build a SaaS product with Digitonix. Plan your MVP, customer workspaces, account roles and subscription billing before launching your first release.",
+      "metaKeywords": "SaaS product development services, SaaS MVP development, multi-tenant SaaS development, subscription billing integration, customer workspaces",
+      "faqs": [
+        {
+          "question": "Does my SaaS MVP need subscription billing?",
+          "answer": "Not necessarily. You might be able to invoice per pilot, but you'll still have to define who is allowed to log in and what a customer is permitted to view."
+        },
+        {
+          "question": "Can you productise your internal tool as SaaS?",
+          "answer": "Let's take a look at the current set-up. An internal tool may depend on a company-wide log-in or assume that support is a desk away. We'll look at what changes are needed to facilitate customer log-ins, onboarding, and support."
+        }
+      ],
+      "headings": [
+        "What we build",
+        "How we work",
+        "Why us?",
+        "Frequently asked questions",
+        "Tell us about your product",
+        "Does my SaaS MVP need subscription billing?",
+        "Can you productise your internal tool as SaaS?"
+      ]
     }
 }
