@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { pageContent } from "@/lib/server/content";
 export const dynamic = "force-dynamic";
 import Link from "next/link";
+import AutomationServicePage, { AutomationServiceLinks } from "@/components/services/AutomationServicePage";
+import { getAutomationService } from "@/data/automation-services";
 import verifiedCopy from "@/data/verified-service-copy.json";
 
 type VerifiedServiceCopy = {
@@ -22,6 +24,21 @@ function getVerifiedCopy(slug: string): VerifiedServiceCopy | undefined {
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const { slug } = await params;
+  const automation = getAutomationService(slug);
+  if (automation) {
+    const url = `https://www.digitonix.in/services/${automation.slug}`;
+    const image = "https://www.digitonix.in/log.png";
+    return {
+      title: automation.title,
+      description: automation.description,
+      alternates: { canonical: url },
+      openGraph: {
+        title: automation.title, description: automation.description, url, siteName: "Digitonix",
+        type: "website", images: [image],
+      },
+      twitter: { card: "summary_large_image", title: automation.title, description: automation.description, images: [image] },
+    };
+  }
     const servicesData = await pageContent("services");
   const service = servicesData.services.find((s) => s.slug == slug);
 
@@ -88,6 +105,8 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 
 export default async function ServiceDetail({ params }: { params: { slug: string } }) {
   const { slug } = await params;
+  const automation = getAutomationService(slug);
+  if (automation) return <AutomationServicePage service={automation} />;
     const servicesData = await pageContent("services");
   const service = servicesData.services.find((s) => s.slug === slug);
 
@@ -218,6 +237,7 @@ export default async function ServiceDetail({ params }: { params: { slug: string
         }}
       />
       <ServiceDetailPage service={service} verifiedText={verified?.text} extraHeadings={verified?.headings} />
+      {slug === "ai-solutions" && <AutomationServiceLinks />}
     </>
   );
 }

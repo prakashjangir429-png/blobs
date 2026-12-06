@@ -1,3 +1,4 @@
+import { automationServices } from "@/data/automation-services";
 import { MetadataRoute } from 'next';
 
 const baseUrl = 'https://www.digitonix.in';
@@ -29,7 +30,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/services/google-ads", "/services/social-media-marketing", "/services/email-marketing",
     "/services/content-marketing", "/services/cloud-devops", "/services/aws", "/services/azure",
     "/services/google-cloud", "/services/devops-consulting", "/services/ci-cd",
-    "/services/server-management", "/services/ai-solutions", "/services/artificial-intelligence",
+    "/services/server-management", "/services/ai-solutions",
+    ...automationServices.map(({ slug }) => `/services/${slug}`),
     "/services/machine-learning", "/services/chatbot-development", "/services/data-analytics",
     "/services/business-intelligence", "/services/cyber-security", "/services/security-audits",
     "/services/penetration-testing", "/services/network-security", "/services/application-security",

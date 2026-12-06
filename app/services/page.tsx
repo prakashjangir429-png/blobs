@@ -1,3 +1,4 @@
+import { AutomationServiceLinks } from "@/components/services/AutomationServicePage";
 import { pageContent } from "@/lib/server/content";
 export const dynamic = "force-dynamic";
 // app/services/page.tsx
@@ -75,6 +76,7 @@ export default async function Services() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       /> */}
       <ServicesPage initialServices={content.services}/>
+      <AutomationServiceLinks />
     </>
   );
 }
