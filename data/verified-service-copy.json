@@ -68,5 +68,35 @@
       "Can you test our mobile experience?",
       "Bring us your slowest page."
     ]
+  },
+  "custom-web-development": {
+    "text": "Custom Web Application Development\n\nA customer needs to move their appointment. Do they have to wait for your office to open? Not if they can pick another slot and see their updated booking online. At Digitonix, we build custom web apps for jobs like this.\n\nWhat we build\n\nCustomer portals – allow customers to view and amend their appointments.\n\nBooking and approval workflows – Give staff the old time, the requested slot and the customer’s note before they confirm the change.\n\nInternal dashboards – Show staff what changed and what still needs a reply.\n\nAPI integrations – Connect your calendar, CRM or payment system where supported. Agree where each record lives and what staff see if an update fails.\n\nHow we work\n\nPlease bring an example of a booking that needed to change. The booking may have started online, moved to email, then ended up in someone’s calendar. We will trace the booking with you and decide what the first version of the app should handle.\n\nTry that version with sample data. Move a booking as a customer, then look at the booking from the staff side. We will check what staff see if the booking system does not reply. Before launch, we will go through the issues and agree who will take care of the app.\n\nWhy choose us?\n\nWe’ve worked on digital projects since 2011, and one thing we always ask is who will correct a record if something goes wrong. That often tells us more about the app you need than a list of features. We then identify who should be able to view and edit data, where it is stored and what is required in order for that data to be managed in the future.\n\nFAQs\n\nDo I need a website or a web app?\n\nIf people just need to be able to check your opening hours or ask for a quote then a website will suffice. If there is a requirement for users to log in and update their information then a web app is required.\n\nCan it link to our CRM and/or calendar?\n\nThis is dependent on the API. We investigate what data can be both retrieved from and sent to these services, and whether we can only export data.\n\nCan it be implemented in phases?\n\nYes. Typically it is easier to firstly develop a booking dashboard rather than a full portal with customer logins, approval workflows and CRM integration. Request a quotation for just the initial version.\n\nTell us what you want people to do online\n\nSimply share a brief summary of what you're working on and the tools that you are currently using. A diagram, or even a screenshot with sensitive data redacted, will help us start the conversation.",
+    "metaTitle": "Custom Web Application Development | Digitonix",
+    "metaDescription": "Build a customer portal, booking workflow or internal dashboard with Digitonix. Plan user roles, API integrations and a first release your team can test.",
+    "metaKeywords": "custom web application development, custom web development services, customer portals, booking and approval workflows, internal dashboards, API integrations, CRM integration",
+    "faqs": [
+      {
+        "question": "Do I need a website or a web app?",
+        "answer": "If people just need to be able to check your opening hours or ask for a quote then a website will suffice. If there is a requirement for users to log in and update their information then a web app is required."
+      },
+      {
+        "question": "Can it link to our CRM and/or calendar?",
+        "answer": "This is dependent on the API. We investigate what data can be both retrieved from and sent to these services, and whether we can only export data."
+      },
+      {
+        "question": "Can it be implemented in phases?",
+        "answer": "Yes. Typically it is easier to firstly develop a booking dashboard rather than a full portal with customer logins, approval workflows and CRM integration. Request a quotation for just the initial version."
+      }
+    ],
+    "headings": [
+      "What we build",
+      "How we work",
+      "Why choose us?",
+      "FAQs",
+      "Tell us what you want people to do online",
+      "Do I need a website or a web app?",
+      "Can it link to our CRM and/or calendar?",
+      "Can it be implemented in phases?"
+    ]
   }
 }
