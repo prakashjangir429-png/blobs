@@ -98,5 +98,35 @@
       "Can it link to our CRM and/or calendar?",
       "Can it be implemented in phases?"
     ]
-  }
+  },
+    "pwa-development": {
+      "text": "Progressive Web App Development Services\n\nA field tech arrives at a job site and realizes they have no signal. Can they still access today's job sheet? With a progressive web app, yes, provided the job sheet was accessed and saved while they had service. A new assignment still needs an internet connection. These details and more are considered when Digitonix builds a PWA. On supported browsers and devices, a PWA can be installed on a device and launched like an app from the device's home screen.\n\nWhat we build\n\nIf you want to convert your website to a PWA, we will firstly analyse what features can be migrated, and consider where it is advantageous to implement ‘offline’ and/or ‘install’. For example, members of staff may need to reference past documentation and/or a customer may want to view a previously accessed catalogue (although payment would still require authorisation). We will analyse these points and then test the app both within a browser and, if applicable, from the app’s home-screen icon.\n\nHow we work\n\nShow us one task that gets interrupted when the network is lost. Choose with us which devices/browsers are to be supported and which parts of your application need to be available offline. We'll perform that task on slow networks, with no network, and upon restoration of the network connection. During handover, we’ll show you what your app stores and how to verify that your users are getting the next version.\n\nWhy trust Digitonix?\n\nSince 2011, we have been building digital projects. If your application is used in a warehouse with spotty Wi-Fi, bring the devices your staff use. We can define what you would like your app to do when offline, test these scenarios on those devices, and provide your team with notes on the tests and any required changes.\n\nFAQs\n\nCan you convert our website to a PWA?\n\nVery often yes. We will analyse your current site and decide whether it is more suitable to update or completely re-develop.\n\nDoes a PWA work offline?\n\nOnly the information that has been previously saved on the PWA can be accessed without internet. Where new data or actions (and indeed server interaction) is needed then a link to the internet will still be required.\n\nCan a PWA replace a native app?\n\nAgain, this will depend on your application requirements. As well as being able to be launched via a URL, users can also install a PWA from a compatible browser. If push notifications or hardware access is required then we will investigate which browsers are compatible and advise accordingly.\n\nShow us where the connection drops.\n\nSimply give us your website URL. Explain what users do when they encounter connection drops. Also tell us which device – a phone, tablet or computer – they are using. One example is enough to help us recommend what features your initial PWA deployment should cover.",
+      "metaTitle": "Progressive Web App Development Services | Digitonix",
+      "metaDescription": "Turn your website into an installable web app. Digitonix plans offline access, browser support, and updates around what your users need to do.",
+      "metaKeywords": "progressive web app development services, PWA development services, convert website to PWA, offline web app development, installable web app",
+      "faqs": [
+        {
+          "question": "Can you convert our website to a PWA?",
+          "answer": "Very often yes. We will analyse your current site and decide whether it is more suitable to update or completely re-develop."
+        },
+        {
+          "question": "Does a PWA work offline?",
+          "answer": "Only the information that has been previously saved on the PWA can be accessed without internet. Where new data or actions (and indeed server interaction) is needed then a link to the internet will still be required."
+        },
+        {
+          "question": "Can a PWA replace a native app?",
+          "answer": "Again, this will depend on your application requirements. As well as being able to be launched via a URL, users can also install a PWA from a compatible browser. If push notifications or hardware access is required then we will investigate which browsers are compatible and advise accordingly."
+        }
+      ],
+      "headings": [
+        "What we build",
+        "How we work",
+        "Why trust Digitonix?",
+        "FAQs",
+        "Show us where the connection drops.",
+        "Can you convert our website to a PWA?",
+        "Does a PWA work offline?",
+        "Can a PWA replace a native app?"
+      ]
+    }
 }
