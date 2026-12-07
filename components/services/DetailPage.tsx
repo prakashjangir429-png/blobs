@@ -87,18 +87,18 @@ export default function ServiceDetailPage({ service, verifiedText, extraHeadings
         </article>
       ) : (
         <>
-          <OverviewSection service={service} />
-          <FeaturesSection service={service} />
-          <TechStackSection service={service} />
-          <ServiceProcessSection service={service} />
-          <WhyChooseServiceSection service={service} />
+          {service.overview && <OverviewSection service={service} />}
+          {service.features && <FeaturesSection service={service} />}
+          {service.techStack && <TechStackSection service={service} />}
+          {service.process && <ServiceProcessSection service={service} />}
+          {service.whyChoose && <WhyChooseServiceSection service={service} />}
         </>
       )}
 
-      <PricingSection service={service} />
-      <CaseStudiesSection service={service} />
-      {!verifiedText && <FAQSection service={service} />}
-      <RelatedServicesSection service={service} />
+      {service.pricing && <PricingSection service={service} />}
+      {service.caseStudies && <CaseStudiesSection service={service} />}
+      {!verifiedText && service.faq && <FAQSection service={service} />}
+      {service.relatedServices && <RelatedServicesSection service={service} />}
       <CTASection service={service} />
     </div>
   );
@@ -631,6 +631,8 @@ export function FAQSection({service}) {
               className="bg-white rounded-xl border border-[#1a3fa0]/08 overflow-hidden"
             >
               <button
+                type="button"
+                aria-expanded={openIndex === idx}
                 onClick={() => setOpenIndex(openIndex === idx ? null : idx)}
                 className="w-full px-6 py-4 flex items-center justify-between text-left"
               >
@@ -640,8 +642,9 @@ export function FAQSection({service}) {
                     }`}
                 />
               </button>
-              {openIndex === idx && (
+              {(openIndex === idx || data.keepAnswersInMarkup) && (
                 <div
+                  hidden={openIndex !== idx}
                   className="px-6 pb-4"
                 >
                   <p className="text-[#4a5578] text-sm leading-relaxed">{faq.answer}</p>

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { pageContent } from "@/lib/server/content";
 export const dynamic = "force-dynamic";
 import Link from "next/link";
-import AutomationServicePage, { AutomationServiceLinks } from "@/components/services/AutomationServicePage";
+import AutomationServiceDetail, { AutomationServiceLinks } from "@/components/services/AutomationServicePage";
 import { getAutomationService } from "@/data/automation-services";
 import verifiedCopy from "@/data/verified-service-copy.json";
 
@@ -106,7 +106,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 export default async function ServiceDetail({ params }: { params: { slug: string } }) {
   const { slug } = await params;
   const automation = getAutomationService(slug);
-  if (automation) return <AutomationServicePage service={automation} />;
+  if (automation) return <AutomationServiceDetail service={automation} />;
     const servicesData = await pageContent("services");
   const service = servicesData.services.find((s) => s.slug === slug);
 
