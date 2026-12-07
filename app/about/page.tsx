@@ -227,6 +227,8 @@ const aboutSchema = {
         ],
       },
     },
+
+    
     {
       "@type": "Organization",
       "@id": "https://www.digitonix.in/#organization",
