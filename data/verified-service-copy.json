@@ -153,5 +153,35 @@
         "Does my SaaS MVP need subscription billing?",
         "Can you productise your internal tool as SaaS?"
       ]
-    }
+    },
+  "cms-development": {
+    "text": "CMS Development Services\n\nA price changes on Friday afternoon. Can your team preview the edit and publish it before the weekend? If a relatively minor website update is still requiring a developer, where is the process getting stuck? Digitonix builds content management systems for the content your team publishes: service pages, articles, case studies and product collections.\n\nWhat we build\n\nMost teams come to us because some part of the site is still a pain to edit. Show us that page. With custom WordPress development, we can make prices, photos and SEO titles editable, then turn the parts you use often into reusable sections.\n\nIf the app and website pull from the same content, we can look at a headless CMS. Strapi and Sanity are two options. Whichever route we take, we'll talk about previews, editor permissions and revision history before you decide how the team should work.\n\nFor a CMS migration, let's look at the existing pages, media and links before we estimate the work. It helps to know what's coming along and what you're happy to leave behind.\n\nHow we work\n\nWe will then prompt you for three URLs. The first URL is a page updated on a weekly basis. The second URL is a recent article, and the third URL is a page that is rarely edited. Through these three URLs, we are able to identify fields that editors need to populate, which pieces of content can be reused, and the workflow in place for getting a draft approved before publishing.\n\nOne of your editors makes a real change on the test site before launch. If they can't find the field or the preview looks wrong, we fix it before the site goes live.\n\nFor a CMS migration project, we monitor media, redirects, scheduled posts and copy. By handover time, your team will know what has moved, and your editor will have already practiced the change they are about to make.\n\nWhy trust Digitonix?\n\nSince 2011, we've been developing digital solutions. Ask us to walk you through an editing workflow like the one you need. Before you approve the project, we’ll agree which templates are included and what content we can migrate. Upon delivery, an editor from your team will trial an edit and query anything that is unclear.\n\nFrequently asked questions\n\nDo we need a headless CMS?\n\nWhere else in your tech stack is the content being consumed? If the answer is 'nowhere', WordPress might be the simpler choice. If, however, you're displaying the same product information in both your website and your app, a headless CMS can enable your editors to update product information in one place, while both consumers display it differently.\n\nCan you move our existing content?\n\nAbsolutely. Don't assume all the content will import fine. Take the opportunity to review the existing site. We'll agree on what pages, posts and files need to be migrated, and if there are page URL changes, where the old URLs will redirect to.\n\nCan editors publish without a developer?\n\nYes, in the scenarios we've designed. Changing an image, or a price, should be able to be done by the person responsible for the content. You, the customer, determine who has the ability to publish content. Adding a new area, or completely different layout, is likely to need a developer.\n\nShow us the edit that takes too long\n\nWhen did you last have to call a developer for a content change? Send us your website link and tell us what you were trying to update. If you use WordPress or another CMS, tell us what's worth keeping. We'll use that example to discuss an upgrade or a rebuild.",
+    "metaTitle": "CMS Development Services | WordPress & Headless | Digitonix",
+    "metaDescription": "Digitonix builds WordPress and headless CMS websites. Plan editor permissions, previews, reusable content and migrations around how your team publishes.",
+    "metaKeywords": "CMS development services, custom WordPress development, headless CMS development, CMS migration, Strapi, Sanity, editor permissions, revision history",
+    "faqs": [
+      {
+        "question": "Do we need a headless CMS?",
+        "answer": "Where else in your tech stack is the content being consumed? If the answer is 'nowhere', WordPress might be the simpler choice. If, however, you're displaying the same product information in both your website and your app, a headless CMS can enable your editors to update product information in one place, while both consumers display it differently."
+      },
+      {
+        "question": "Can you move our existing content?",
+        "answer": "Absolutely. Don't assume all the content will import fine. Take the opportunity to review the existing site. We'll agree on what pages, posts and files need to be migrated, and if there are page URL changes, where the old URLs will redirect to."
+      },
+      {
+        "question": "Can editors publish without a developer?",
+        "answer": "Yes, in the scenarios we've designed. Changing an image, or a price, should be able to be done by the person responsible for the content. You, the customer, determine who has the ability to publish content. Adding a new area, or completely different layout, is likely to need a developer."
+      }
+    ],
+    "headings": [
+      "What we build",
+      "How we work",
+      "Why trust Digitonix?",
+      "Frequently asked questions",
+      "Show us the edit that takes too long",
+      "Do we need a headless CMS?",
+      "Can you move our existing content?",
+      "Can editors publish without a developer?"
+    ]
+  }
 }
