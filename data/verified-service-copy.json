@@ -183,5 +183,30 @@
       "Can you move our existing content?",
       "Can editors publish without a developer?"
     ]
+  },
+  "landing-pages": {
+    "text": "Landing Page Design and Development\n\nSomeone clicks an ad for a free consultation. If they land on your homepage, they have to look for the offer again. A campaign landing page gives them the details they clicked for, shows who the offer is for and tells them what happens after they enquire.\n\nWhat we build\n\nAn enquiry shouldn't just go into limbo. With our landing page design and development services, we create a responsive landing page focused on one offer, build the form and send new enquiries directly to your inbox or CRM.\n\nThen, we investigate what happens after a visitor submits the form. Where your analytics and consent settings allow, we can track successful form submissions, so that a hit on the submit button isn't counted as a completed enquiry.\n\nHow we work\n\nWe'll ask you for the ad or search term that sends people to the page. Then we'll make sure the headline aligns with the offer and determine what form fields are essential. Once the page is ready, we test it on a mobile phone, submit a test enquiry and check the visitor's confirmation, where the enquiry goes and if tracking picked up the completed form (subject to your configuration).\n\nWhy trust Digitonix?\n\nDigitonix has worked on digital projects since 2011. Before we launch, we'll agree with you on where enquiries go and what your team will need to edit for the next campaign. At handover, we'll show you how to make those changes yourself.\n\nFrequently asked questions\n\nIs it time to change our landing page?\n\nNot necessarily. Send us the page and the ad that points to it. If the offer is difficult to find or the form requires a lot of information, then addressing that may be more useful than redesigning the landing page.\n\nCan you connect the form to our CRM?\n\nAfter understanding the process of how leads enter your CRM, we can integrate the form to a CRM that supports it. Before launch, we'll send a test enquiry and confirm it goes to the right place.\n\nShow us your campaign\n\nSubmit the page or draft ad, tell us what you want visitors to do next, and where you'd like their enquiries to be sent, and we'll use this to determine the scope.",
+    "metaTitle": "Landing Page Design & Development | Digitonix",
+    "metaDescription": "Give each campaign a page that matches its offer. Digitonix designs and builds landing pages with enquiry forms, tracking and handover.",
+    "metaKeywords": "landing page design and development services, campaign landing page, responsive landing page, CRM form integration, form submission tracking",
+    "faqs": [
+      {
+        "question": "Is it time to change our landing page?",
+        "answer": "Not necessarily. Send us the page and the ad that points to it. If the offer is difficult to find or the form requires a lot of information, then addressing that may be more useful than redesigning the landing page."
+      },
+      {
+        "question": "Can you connect the form to our CRM?",
+        "answer": "After understanding the process of how leads enter your CRM, we can integrate the form to a CRM that supports it. Before launch, we'll send a test enquiry and confirm it goes to the right place."
+      }
+    ],
+    "headings": [
+      "What we build",
+      "How we work",
+      "Why trust Digitonix?",
+      "Frequently asked questions",
+      "Is it time to change our landing page?",
+      "Can you connect the form to our CRM?",
+      "Show us your campaign"
+    ]
   }
 }
